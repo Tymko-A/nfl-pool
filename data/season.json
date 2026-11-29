@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "Sun, 11/29, 12:15 PM ET",
+  "updated": "Sun, 11/29, 5:56 PM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -91,11 +91,11 @@
     "HOU": {
       "name": "Houston Texans",
       "conf": "AFC",
-      "w": 4,
+      "w": 5,
       "l": 6,
       "t": 0,
-      "pf": 259,
-      "pa": 222,
+      "pf": 285,
+      "pa": 245,
       "color": "#03202f"
     },
     "SF": {
@@ -171,11 +171,11 @@
     "JAX": {
       "name": "Jacksonville Jaguars",
       "conf": "AFC",
-      "w": 7,
+      "w": 8,
       "l": 3,
       "t": 0,
-      "pf": 287,
-      "pa": 167,
+      "pf": 324,
+      "pa": 187,
       "color": "#006778"
     },
     "PHI": {
@@ -192,10 +192,10 @@
       "name": "Baltimore Ravens",
       "conf": "AFC",
       "w": 4,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pf": 242,
-      "pa": 294,
+      "pf": 265,
+      "pa": 320,
       "color": "#241773"
     },
     "SEA": {
@@ -318,7 +318,7 @@
       "W",
       "W",
       "L",
-      ""
+      "W"
     ],
     "TB": [
       "L",
@@ -360,7 +360,7 @@
       "W",
       "L",
       "L",
-      ""
+      "L"
     ],
     "TEN": [
       "L",
@@ -374,7 +374,7 @@
       "",
       "L",
       "L",
-      ""
+      "L"
     ],
     "NYJ": [
       "W",
@@ -388,7 +388,7 @@
       "L",
       "L",
       "W",
-      ""
+      "W"
     ],
     "IND": [
       "L",
@@ -402,7 +402,7 @@
       "L",
       "W",
       "L",
-      ""
+      "L"
     ],
     "BAL": [
       "W",
@@ -416,7 +416,7 @@
       "L",
       "L",
       "L",
-      ""
+      "L"
     ],
     "PIT": [
       "W",
@@ -444,7 +444,7 @@
       "L",
       "L",
       "",
-      ""
+      "L"
     ],
     "CAR": [
       "L",
@@ -486,7 +486,7 @@
       "W",
       "W",
       "L",
-      ""
+      "W"
     ],
     "CLE": [
       "L",
@@ -514,7 +514,7 @@
       "W",
       "L",
       "W",
-      ""
+      "W"
     ],
     "BUF": [
       "W",
@@ -556,7 +556,7 @@
       "L",
       "L",
       "L",
-      ""
+      "L"
     ],
     "MIN": [
       "W",
@@ -570,7 +570,7 @@
       "L",
       "W",
       "L",
-      ""
+      "W"
     ],
     "GB": [
       "L",
@@ -654,7 +654,7 @@
       "W",
       "L",
       "W",
-      ""
+      "W"
     ],
     "DAL": [
       "L",
@@ -700,6 +700,88 @@
     ]
   },
   "games": [
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "TEN",
+      "home": "JAX",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "T. Lawrence (JAX)",
+          "25/31, 258 YDS"
+        ],
+        [
+          "RUSH",
+          "A. Abdullah (JAX)",
+          "8 CAR, 43 YDS"
+        ],
+        [
+          "REC",
+          "J. Meyers (JAX)",
+          "6 REC, 60 YDS"
+        ],
+        [
+          "PASS",
+          "C. Ward (TEN)",
+          "27/36, 253 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "T. Pollard (TEN)",
+          "20 CAR, 75 YDS"
+        ],
+        [
+          "REC",
+          "C. Tate (TEN)",
+          "8 REC, 141 YDS"
+        ]
+      ],
+      "as": 20,
+      "hs": 37
+    },
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "BAL",
+      "home": "HOU",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "C.J. Stroud (HOU)",
+          "26/42, 346 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "D. Montgomery (HOU)",
+          "13 CAR, 35 YDS"
+        ],
+        [
+          "REC",
+          "N. Collins (HOU)",
+          "6 REC, 102 YDS"
+        ],
+        [
+          "PASS",
+          "J. Brissett (BAL)",
+          "13/27, 251 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "D. Henry (BAL)",
+          "20 CAR, 83 YDS"
+        ],
+        [
+          "REC",
+          "Z. Flowers (BAL)",
+          "5 REC, 110 YDS, 1 TD"
+        ]
+      ],
+      "as": 23,
+      "hs": 26
+    },
     {
       "when": "Wed 11/25 · Final",
       "away": "GB",
@@ -906,36 +988,26 @@
       "hs": 27
     },
     {
-      "when": "Sun 11/29 · 1:00 PM ET",
-      "away": "TEN",
-      "home": "JAX",
-      "done": false,
-      "live": false,
-      "leaders": []
-    },
-    {
-      "when": "Sun 11/29 · 1:00 PM ET",
-      "away": "BAL",
-      "home": "HOU",
-      "done": false,
-      "live": false,
-      "leaders": []
-    },
-    {
-      "when": "Sun 11/29 · 4:05 PM ET",
+      "when": "Sun 11/29 · 12:28 - 3rd",
       "away": "NE",
       "home": "LAC",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 28,
+      "hs": 7,
+      "clock": "12:28 - 3rd"
     },
     {
-      "when": "Sun 11/29 · 4:25 PM ET",
+      "when": "Sun 11/29 · Halftime",
       "away": "SEA",
       "home": "SF",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 17,
+      "hs": 3,
+      "clock": "Halftime"
     },
     {
       "when": "Mon 11/30 · 8:15 PM ET",
