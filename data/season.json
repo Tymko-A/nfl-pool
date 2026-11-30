@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "Sun, 11/29, 5:56 PM ET",
+  "updated": "Sun, 11/29, 10:52 PM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -71,11 +71,11 @@
     "NE": {
       "name": "New England Patriots",
       "conf": "NFC",
-      "w": 5,
+      "w": 6,
       "l": 5,
       "t": 0,
-      "pf": 221,
-      "pa": 242,
+      "pf": 256,
+      "pa": 252,
       "color": "#002a5c"
     },
     "TB": {
@@ -101,11 +101,11 @@
     "SF": {
       "name": "San Francisco 49ers",
       "conf": "AFC",
-      "w": 9,
+      "w": 10,
       "l": 1,
       "t": 0,
-      "pf": 316,
-      "pa": 206,
+      "pf": 336,
+      "pa": 223,
       "color": "#aa0000"
     },
     "PIT": {
@@ -202,20 +202,20 @@
       "name": "Seattle Seahawks",
       "conf": "AFC",
       "w": 6,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pf": 223,
-      "pa": 175,
+      "pf": 240,
+      "pa": 195,
       "color": "#69be28"
     },
     "LAC": {
       "name": "Los Angeles Chargers",
       "conf": "NFC",
       "w": 1,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pf": 168,
-      "pa": 266,
+      "pf": 178,
+      "pa": 301,
       "color": "#0080c6"
     },
     "CAR": {
@@ -262,7 +262,7 @@
       "W",
       "W",
       "",
-      ""
+      "L"
     ],
     "NE": [
       "L",
@@ -276,7 +276,7 @@
       "L",
       "L",
       "",
-      ""
+      "W"
     ],
     "LAR": [
       "L",
@@ -304,7 +304,7 @@
       "W",
       "W",
       "W",
-      ""
+      "W"
     ],
     "CIN": [
       "W",
@@ -612,7 +612,7 @@
       "L",
       "W",
       "W",
-      ""
+      "W"
     ],
     "LAC": [
       "L",
@@ -626,7 +626,7 @@
       "L",
       "W",
       "L",
-      ""
+      "L"
     ],
     "ARI": [
       "W",
@@ -640,7 +640,7 @@
       "L",
       "L",
       "L",
-      ""
+      "L"
     ],
     "NYG": [
       "W",
@@ -781,6 +781,88 @@
       ],
       "as": 23,
       "hs": 26
+    },
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "NE",
+      "home": "LAC",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "D. Uiagalelei (LAC)",
+          "15/34, 180 YDS, 1 INT"
+        ],
+        [
+          "RUSH",
+          "O. Hampton (LAC)",
+          "22 CAR, 100 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "T. Harris (LAC)",
+          "6 REC, 57 YDS"
+        ],
+        [
+          "PASS",
+          "T. DeVito (NE)",
+          "17/22, 188 YDS, 2 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "R. Stevenson (NE)",
+          "18 CAR, 109 YDS, 3 TD"
+        ],
+        [
+          "REC",
+          "E. Raridon (NE)",
+          "3 REC, 69 YDS"
+        ]
+      ],
+      "as": 35,
+      "hs": 10
+    },
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "SEA",
+      "home": "SF",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "M. Jones (SF)",
+          "18/35, 225 YDS, 2 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "C. McCaffrey (SF)",
+          "13 CAR, 55 YDS"
+        ],
+        [
+          "REC",
+          "D. Samuel Sr. (SF)",
+          "6 REC, 87 YDS"
+        ],
+        [
+          "PASS",
+          "S. Darnold (SEA)",
+          "19/27, 211 YDS, 2 TD, 2 INT"
+        ],
+        [
+          "RUSH",
+          "Z. Charbonnet (SEA)",
+          "15 CAR, 58 YDS"
+        ],
+        [
+          "REC",
+          "J. Smith-Njigba (SEA)",
+          "7 REC, 138 YDS, 1 TD"
+        ]
+      ],
+      "as": 17,
+      "hs": 20
     },
     {
       "when": "Wed 11/25 · Final",
@@ -986,28 +1068,6 @@
       ],
       "as": 5,
       "hs": 27
-    },
-    {
-      "when": "Sun 11/29 · 12:28 - 3rd",
-      "away": "NE",
-      "home": "LAC",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 28,
-      "hs": 7,
-      "clock": "12:28 - 3rd"
-    },
-    {
-      "when": "Sun 11/29 · Halftime",
-      "away": "SEA",
-      "home": "SF",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 17,
-      "hs": 3,
-      "clock": "Halftime"
     },
     {
       "when": "Mon 11/30 · 8:15 PM ET",
