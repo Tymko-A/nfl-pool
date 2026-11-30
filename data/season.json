@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "Sun, 11/29, 10:52 PM ET",
+  "updated": "Mon, 11/30, 1:43 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -500,7 +500,7 @@
       "L",
       "W",
       "",
-      ""
+      "L"
     ],
     "HOU": [
       "L",
@@ -542,7 +542,7 @@
       "L",
       "L",
       "L",
-      ""
+      "W"
     ],
     "MIA": [
       "L",
@@ -700,170 +700,6 @@
     ]
   },
   "games": [
-    {
-      "when": "Sun 11/29 · Final",
-      "away": "TEN",
-      "home": "JAX",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "T. Lawrence (JAX)",
-          "25/31, 258 YDS"
-        ],
-        [
-          "RUSH",
-          "A. Abdullah (JAX)",
-          "8 CAR, 43 YDS"
-        ],
-        [
-          "REC",
-          "J. Meyers (JAX)",
-          "6 REC, 60 YDS"
-        ],
-        [
-          "PASS",
-          "C. Ward (TEN)",
-          "27/36, 253 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "T. Pollard (TEN)",
-          "20 CAR, 75 YDS"
-        ],
-        [
-          "REC",
-          "C. Tate (TEN)",
-          "8 REC, 141 YDS"
-        ]
-      ],
-      "as": 20,
-      "hs": 37
-    },
-    {
-      "when": "Sun 11/29 · Final",
-      "away": "BAL",
-      "home": "HOU",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "C.J. Stroud (HOU)",
-          "26/42, 346 YDS, 2 TD"
-        ],
-        [
-          "RUSH",
-          "D. Montgomery (HOU)",
-          "13 CAR, 35 YDS"
-        ],
-        [
-          "REC",
-          "N. Collins (HOU)",
-          "6 REC, 102 YDS"
-        ],
-        [
-          "PASS",
-          "J. Brissett (BAL)",
-          "13/27, 251 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "D. Henry (BAL)",
-          "20 CAR, 83 YDS"
-        ],
-        [
-          "REC",
-          "Z. Flowers (BAL)",
-          "5 REC, 110 YDS, 1 TD"
-        ]
-      ],
-      "as": 23,
-      "hs": 26
-    },
-    {
-      "when": "Sun 11/29 · Final",
-      "away": "NE",
-      "home": "LAC",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "D. Uiagalelei (LAC)",
-          "15/34, 180 YDS, 1 INT"
-        ],
-        [
-          "RUSH",
-          "O. Hampton (LAC)",
-          "22 CAR, 100 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "T. Harris (LAC)",
-          "6 REC, 57 YDS"
-        ],
-        [
-          "PASS",
-          "T. DeVito (NE)",
-          "17/22, 188 YDS, 2 TD, 1 INT"
-        ],
-        [
-          "RUSH",
-          "R. Stevenson (NE)",
-          "18 CAR, 109 YDS, 3 TD"
-        ],
-        [
-          "REC",
-          "E. Raridon (NE)",
-          "3 REC, 69 YDS"
-        ]
-      ],
-      "as": 35,
-      "hs": 10
-    },
-    {
-      "when": "Sun 11/29 · Final",
-      "away": "SEA",
-      "home": "SF",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "M. Jones (SF)",
-          "18/35, 225 YDS, 2 TD, 1 INT"
-        ],
-        [
-          "RUSH",
-          "C. McCaffrey (SF)",
-          "13 CAR, 55 YDS"
-        ],
-        [
-          "REC",
-          "D. Samuel Sr. (SF)",
-          "6 REC, 87 YDS"
-        ],
-        [
-          "PASS",
-          "S. Darnold (SEA)",
-          "19/27, 211 YDS, 2 TD, 2 INT"
-        ],
-        [
-          "RUSH",
-          "Z. Charbonnet (SEA)",
-          "15 CAR, 58 YDS"
-        ],
-        [
-          "REC",
-          "J. Smith-Njigba (SEA)",
-          "7 REC, 138 YDS, 1 TD"
-        ]
-      ],
-      "as": 17,
-      "hs": 20
-    },
     {
       "when": "Wed 11/25 · Final",
       "away": "GB",
@@ -1068,6 +904,170 @@
       ],
       "as": 5,
       "hs": 27
+    },
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "TEN",
+      "home": "JAX",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "T. Lawrence (JAX)",
+          "25/31, 258 YDS"
+        ],
+        [
+          "RUSH",
+          "A. Abdullah (JAX)",
+          "8 CAR, 43 YDS"
+        ],
+        [
+          "REC",
+          "J. Meyers (JAX)",
+          "6 REC, 60 YDS"
+        ],
+        [
+          "PASS",
+          "C. Ward (TEN)",
+          "27/36, 253 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "T. Pollard (TEN)",
+          "20 CAR, 75 YDS"
+        ],
+        [
+          "REC",
+          "C. Tate (TEN)",
+          "8 REC, 141 YDS"
+        ]
+      ],
+      "as": 20,
+      "hs": 37
+    },
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "BAL",
+      "home": "HOU",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "C.J. Stroud (HOU)",
+          "26/42, 346 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "D. Montgomery (HOU)",
+          "13 CAR, 35 YDS"
+        ],
+        [
+          "REC",
+          "N. Collins (HOU)",
+          "6 REC, 102 YDS"
+        ],
+        [
+          "PASS",
+          "J. Brissett (BAL)",
+          "13/27, 251 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "D. Henry (BAL)",
+          "20 CAR, 83 YDS"
+        ],
+        [
+          "REC",
+          "Z. Flowers (BAL)",
+          "5 REC, 110 YDS, 1 TD"
+        ]
+      ],
+      "as": 23,
+      "hs": 26
+    },
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "NE",
+      "home": "LAC",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "D. Uiagalelei (LAC)",
+          "15/34, 180 YDS, 1 INT"
+        ],
+        [
+          "RUSH",
+          "O. Hampton (LAC)",
+          "22 CAR, 100 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "T. Harris (LAC)",
+          "6 REC, 57 YDS"
+        ],
+        [
+          "PASS",
+          "T. DeVito (NE)",
+          "17/22, 188 YDS, 2 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "R. Stevenson (NE)",
+          "18 CAR, 109 YDS, 3 TD"
+        ],
+        [
+          "REC",
+          "E. Raridon (NE)",
+          "3 REC, 69 YDS"
+        ]
+      ],
+      "as": 35,
+      "hs": 10
+    },
+    {
+      "when": "Sun 11/29 · Final",
+      "away": "SEA",
+      "home": "SF",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "M. Jones (SF)",
+          "18/35, 225 YDS, 2 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "C. McCaffrey (SF)",
+          "13 CAR, 55 YDS"
+        ],
+        [
+          "REC",
+          "D. Samuel Sr. (SF)",
+          "6 REC, 87 YDS"
+        ],
+        [
+          "PASS",
+          "S. Darnold (SEA)",
+          "19/27, 211 YDS, 2 TD, 2 INT"
+        ],
+        [
+          "RUSH",
+          "Z. Charbonnet (SEA)",
+          "15 CAR, 58 YDS"
+        ],
+        [
+          "REC",
+          "J. Smith-Njigba (SEA)",
+          "7 REC, 138 YDS, 1 TD"
+        ]
+      ],
+      "as": 17,
+      "hs": 20
     },
     {
       "when": "Mon 11/30 · 8:15 PM ET",
