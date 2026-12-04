@@ -249,13 +249,16 @@ single entry with their names joined.
 STYLE EXAMPLES FROM PREVIOUS SEASONS
 ${examples}`;
 
-const MODEL = process.env.RECAP_MODEL || "claude-sonnet-4-5";
+// claude-sonnet-4-5 was retired on 2026-11-30 and now returns an error.
+const MODEL = process.env.RECAP_MODEL || "claude-sonnet-5-5";
 
 // A full week of finals needs far more room than 4k: the prompt asks for two or
 // three paragraphs per completed game plus an entry per entrant. If the answer
 // is cut off at the cap the JSON is truncated and unparseable, which is how this
 // job failed in Week 2 with 4000.
-const MAX_TOKENS = Number(process.env.RECAP_MAX_TOKENS || 16000);
+// Sonnet 5.5 thinks by default and that thinking counts against this cap, so
+// leave plenty of headroom above the ~10k the recap itself needs.
+const MAX_TOKENS = Number(process.env.RECAP_MAX_TOKENS || 32000);
 
 async function ask(extraSystem) {
   const res = await fetch("https://api.anthropic.com/v1/messages", {
@@ -270,9 +273,9 @@ async function ask(extraSystem) {
       max_tokens: MAX_TOKENS,
       system: extraSystem ? SYSTEM + "\n\n" + extraSystem : SYSTEM,
       messages: [
-        { role: "user", content: `Write the Week ${recapWeek} recap — a look back at the completed week — from this brief.\n\n${JSON.stringify(brief, null, 2)}` },
-        // Prefill the opening brace so the reply can only be the JSON object.
-        { role: "assistant", content: "{" }
+        // No assistant prefill: Sonnet 4.6 and later reject it with a 400.
+        // parseRecap() pulls the JSON object out of the reply instead.
+        { role: "user", content: `Write the Week ${recapWeek} recap — a look back at the completed week — from this brief.\n\n${JSON.stringify(brief, null, 2)}\n\nReply with the JSON object only: start with { and end with }, no prose and no code fences.` }
       ]
     })
   });
@@ -285,7 +288,8 @@ async function ask(extraSystem) {
 
   const body = await res.json();
   const stop = body.stop_reason;
-  let text = "{" + body.content.map(c => c.text ?? "").join("");
+  // Only text blocks — thinking blocks carry no reply text.
+  let text = body.content.filter(c => c.type === "text").map(c => c.text).join("");
   text = text.replace(/^\s*```(?:json)?\s*/i, "").replace(/\s*```\s*$/, "").trim();
 
   console.log(`model=${MODEL} stop_reason=${stop} in=${body.usage?.input_tokens} out=${body.usage?.output_tokens}/${MAX_TOKENS}`);
