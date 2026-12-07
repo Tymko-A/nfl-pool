@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "updated": "Sun, 12/6, 11:04 PM ET",
+  "updated": "Mon, 12/7, 1:43 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -92,10 +92,10 @@
       "name": "Houston Texans",
       "conf": "AFC",
       "w": 5,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pf": 285,
-      "pa": 245,
+      "pf": 295,
+      "pa": 258,
       "color": "#03202f"
     },
     "SF": {
@@ -111,11 +111,11 @@
     "PIT": {
       "name": "Pittsburgh Steelers",
       "conf": "AFC",
-      "w": 7,
+      "w": 8,
       "l": 4,
       "t": 0,
-      "pf": 241,
-      "pa": 206,
+      "pf": 254,
+      "pa": 216,
       "color": "#ffb612"
     },
     "DAL": {
@@ -443,7 +443,7 @@
       "L",
       "L",
       "W",
-      ""
+      "W"
     ],
     "ATL": [
       "L",
@@ -533,7 +533,7 @@
       "L",
       "W",
       "W",
-      ""
+      "L"
     ],
     "BUF": [
       "W",
@@ -732,6 +732,47 @@
     ]
   },
   "games": [
+    {
+      "when": "Thu 12/3 · Final",
+      "away": "KC",
+      "home": "LAR",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "M. Stafford (LAR)",
+          "14/22, 126 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "B. Corum (LAR)",
+          "19 CAR, 107 YDS"
+        ],
+        [
+          "REC",
+          "T. Higbee (LAR)",
+          "2 REC, 33 YDS"
+        ],
+        [
+          "PASS",
+          "P. Mahomes (KC)",
+          "28/43, 315 YDS, 2 INT"
+        ],
+        [
+          "RUSH",
+          "K. Walker III (KC)",
+          "20 CAR, 60 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "J. Downs (KC)",
+          "8 REC, 86 YDS"
+        ]
+      ],
+      "as": 17,
+      "hs": 10
+    },
     {
       "when": "Sun 12/6 · Final",
       "away": "DET",
@@ -1102,56 +1143,45 @@
       "hs": 26
     },
     {
-      "when": "Thu 12/3 · Final",
-      "away": "KC",
-      "home": "LAR",
+      "when": "Sun 12/6 · Final",
+      "away": "HOU",
+      "home": "PIT",
       "done": true,
       "live": false,
       "leaders": [
         [
           "PASS",
-          "M. Stafford (LAR)",
-          "14/22, 126 YDS, 1 TD"
+          "M. Rudolph (PIT)",
+          "20/29, 286 YDS, 1 TD, 1 INT"
         ],
         [
           "RUSH",
-          "B. Corum (LAR)",
-          "19 CAR, 107 YDS"
+          "J. Warren (PIT)",
+          "18 CAR, 63 YDS"
         ],
         [
           "REC",
-          "T. Higbee (LAR)",
-          "2 REC, 33 YDS"
+          "D. Metcalf (PIT)",
+          "4 REC, 59 YDS"
         ],
         [
           "PASS",
-          "P. Mahomes (KC)",
-          "28/43, 315 YDS, 2 INT"
+          "C.J. Stroud (HOU)",
+          "25/39, 238 YDS, 1 TD, 1 INT"
         ],
         [
           "RUSH",
-          "K. Walker III (KC)",
-          "20 CAR, 60 YDS, 1 TD"
+          "W. Marks (HOU)",
+          "10 CAR, 45 YDS"
         ],
         [
           "REC",
-          "J. Downs (KC)",
-          "8 REC, 86 YDS"
+          "X. Hutchinson (HOU)",
+          "4 REC, 83 YDS"
         ]
       ],
-      "as": 17,
-      "hs": 10
-    },
-    {
-      "when": "Sun 12/6 · 1:52 - 4th",
-      "away": "HOU",
-      "home": "PIT",
-      "done": false,
-      "live": true,
-      "leaders": [],
       "as": 10,
-      "hs": 10,
-      "clock": "1:52 - 4th"
+      "hs": 13
     },
     {
       "when": "Mon 12/7 · 8:15 PM ET",
