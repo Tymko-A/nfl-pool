@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "updated": "Sun, 12/6, 5:59 PM ET",
+  "updated": "Sun, 12/6, 11:04 PM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -71,11 +71,11 @@
     "NE": {
       "name": "New England Patriots",
       "conf": "NFC",
-      "w": 6,
+      "w": 7,
       "l": 5,
       "t": 0,
-      "pf": 256,
-      "pa": 252,
+      "pf": 282,
+      "pa": 276,
       "color": "#002a5c"
     },
     "TB": {
@@ -132,10 +132,10 @@
       "name": "Buffalo Bills",
       "conf": "NFC",
       "w": 10,
-      "l": 1,
+      "l": 2,
       "t": 0,
-      "pf": 326,
-      "pa": 218,
+      "pf": 350,
+      "pa": 244,
       "color": "#00338d"
     },
     "GB": {
@@ -151,11 +151,11 @@
     "DEN": {
       "name": "Denver Broncos",
       "conf": "NFC",
-      "w": 8,
+      "w": 9,
       "l": 3,
       "t": 0,
-      "pf": 241,
-      "pa": 237,
+      "pf": 282,
+      "pa": 247,
       "color": "#fb4f14"
     },
     "DET": {
@@ -182,10 +182,10 @@
       "name": "Philadelphia Eagles",
       "conf": "AFC",
       "w": 4,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pf": 206,
-      "pa": 275,
+      "pf": 244,
+      "pa": 314,
       "color": "#004c54"
     },
     "BAL": {
@@ -222,10 +222,10 @@
       "name": "Carolina Panthers",
       "conf": "AFC",
       "w": 6,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pf": 292,
-      "pa": 289,
+      "pf": 309,
+      "pa": 319,
       "color": "#0085ca"
     },
     "KC": {
@@ -278,7 +278,7 @@
       "L",
       "",
       "W",
-      ""
+      "W"
     ],
     "LAR": [
       "L",
@@ -473,7 +473,7 @@
       "W",
       "W",
       "W",
-      ""
+      "L"
     ],
     "CHI": [
       "W",
@@ -548,7 +548,7 @@
       "W",
       "W",
       "W",
-      ""
+      "L"
     ],
     "LV": [
       "W",
@@ -578,7 +578,7 @@
       "L",
       "L",
       "L",
-      ""
+      "L"
     ],
     "MIN": [
       "W",
@@ -593,7 +593,7 @@
       "W",
       "L",
       "W",
-      ""
+      "W"
     ],
     "GB": [
       "L",
@@ -623,7 +623,7 @@
       "",
       "W",
       "W",
-      ""
+      "L"
     ],
     "WSH": [
       "L",
@@ -668,7 +668,7 @@
       "L",
       "L",
       "L",
-      ""
+      "W"
     ],
     "NYG": [
       "W",
@@ -728,7 +728,7 @@
       "",
       "W",
       "L",
-      ""
+      "W"
     ]
   },
   "games": [
@@ -938,6 +938,170 @@
       "hs": 20
     },
     {
+      "when": "Sun 12/6 · Final",
+      "away": "MIA",
+      "home": "DEN",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "B. Nix (DEN)",
+          "23/27, 258 YDS, 3 TD"
+        ],
+        [
+          "RUSH",
+          "J. Coleman (DEN)",
+          "18 CAR, 90 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "P. Bryant (DEN)",
+          "8 REC, 115 YDS, 2 TD"
+        ],
+        [
+          "PASS",
+          "K. McCord (MIA)",
+          "15/25, 162 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "O. Gordon II (MIA)",
+          "7 CAR, 32 YDS"
+        ],
+        [
+          "REC",
+          "C. Douglas (MIA)",
+          "4 REC, 70 YDS"
+        ]
+      ],
+      "as": 10,
+      "hs": 41
+    },
+    {
+      "when": "Sun 12/6 · Final",
+      "away": "PHI",
+      "home": "ARI",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "K. Slovis (ARI)",
+          "17/23, 309 YDS, 3 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "T. Allgeier (ARI)",
+          "29 CAR, 141 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "R. Virgil (ARI)",
+          "2 REC, 114 YDS, 2 TD"
+        ],
+        [
+          "PASS",
+          "J. Milton III (PHI)",
+          "15/28, 155 YDS, 2 TD, 2 INT"
+        ],
+        [
+          "RUSH",
+          "S. Barkley (PHI)",
+          "13 CAR, 100 YDS, 2 TD"
+        ],
+        [
+          "REC",
+          "D. Smith (PHI)",
+          "4 REC, 60 YDS, 1 TD"
+        ]
+      ],
+      "as": 38,
+      "hs": 39
+    },
+    {
+      "when": "Sun 12/6 · Final",
+      "away": "CAR",
+      "home": "MIN",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "K. Cousins (MIN)",
+          "28/42, 382 YDS, 2 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "A. Jones Sr. (MIN)",
+          "11 CAR, 56 YDS"
+        ],
+        [
+          "REC",
+          "J. Jefferson (MIN)",
+          "13 REC, 219 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "B. Young (CAR)",
+          "23/38, 255 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "C. Hubbard (CAR)",
+          "11 CAR, 51 YDS"
+        ],
+        [
+          "REC",
+          "T. McMillan (CAR)",
+          "5 REC, 94 YDS, 1 TD"
+        ]
+      ],
+      "as": 17,
+      "hs": 30
+    },
+    {
+      "when": "Sun 12/6 · Final",
+      "away": "BUF",
+      "home": "NE",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "T. DeVito (NE)",
+          "19/25, 265 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "R. Stevenson (NE)",
+          "17 CAR, 92 YDS"
+        ],
+        [
+          "REC",
+          "D. Douglas (NE)",
+          "5 REC, 76 YDS"
+        ],
+        [
+          "PASS",
+          "J. Allen (BUF)",
+          "18/31, 217 YDS, 2 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "J. Allen (BUF)",
+          "8 CAR, 70 YDS"
+        ],
+        [
+          "REC",
+          "K. Shakir (BUF)",
+          "5 REC, 90 YDS, 1 TD"
+        ]
+      ],
+      "as": 24,
+      "hs": 26
+    },
+    {
       "when": "Thu 12/3 · Final",
       "away": "KC",
       "home": "LAR",
@@ -979,56 +1143,15 @@
       "hs": 10
     },
     {
-      "when": "Sun 12/6 · 11:50 - 3rd",
-      "away": "MIA",
-      "home": "DEN",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 3,
-      "hs": 27,
-      "clock": "11:50 - 3rd"
-    },
-    {
-      "when": "Sun 12/6 · 8:50 - 3rd",
-      "away": "PHI",
-      "home": "ARI",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 28,
-      "hs": 20,
-      "clock": "8:50 - 3rd"
-    },
-    {
-      "when": "Sun 12/6 · Halftime",
-      "away": "CAR",
-      "home": "MIN",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 0,
-      "hs": 20,
-      "clock": "Halftime"
-    },
-    {
-      "when": "Sun 12/6 · Halftime",
-      "away": "BUF",
-      "home": "NE",
+      "when": "Sun 12/6 · 1:52 - 4th",
+      "away": "HOU",
+      "home": "PIT",
       "done": false,
       "live": true,
       "leaders": [],
       "as": 10,
-      "hs": 20,
-      "clock": "Halftime"
-    },
-    {
-      "when": "Sun 12/6 · 8:20 PM ET",
-      "away": "HOU",
-      "home": "PIT",
-      "done": false,
-      "live": false,
-      "leaders": []
+      "hs": 10,
+      "clock": "1:52 - 4th"
     },
     {
       "when": "Mon 12/7 · 8:15 PM ET",
