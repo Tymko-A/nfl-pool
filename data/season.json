@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "updated": "Mon, 12/7, 5:14 PM ET",
+  "updated": "Tue, 12/8, 5:17 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -122,10 +122,10 @@
       "name": "Dallas Cowboys",
       "conf": "AFC",
       "w": 5,
-      "l": 7,
+      "l": 8,
       "t": 0,
-      "pf": 375,
-      "pa": 351,
+      "pf": 385,
+      "pa": 387,
       "color": "#041e42"
     },
     "BUF": {
@@ -201,11 +201,11 @@
     "SEA": {
       "name": "Seattle Seahawks",
       "conf": "AFC",
-      "w": 6,
+      "w": 7,
       "l": 5,
       "t": 0,
-      "pf": 240,
-      "pa": 195,
+      "pf": 276,
+      "pa": 205,
       "color": "#69be28"
     },
     "LAC": {
@@ -263,7 +263,7 @@
       "W",
       "",
       "L",
-      ""
+      "W"
     ],
     "NE": [
       "L",
@@ -698,7 +698,7 @@
       "L",
       "W",
       "L",
-      ""
+      "L"
     ],
     "KC": [
       "W",
@@ -1184,12 +1184,45 @@
       "hs": 13
     },
     {
-      "when": "Mon 12/7 · 8:15 PM ET",
+      "when": "Mon 12/7 · Final",
       "away": "DAL",
       "home": "SEA",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "S. Darnold (SEA)",
+          "10/14, 137 YDS"
+        ],
+        [
+          "RUSH",
+          "Z. Charbonnet (SEA)",
+          "23 CAR, 111 YDS, 2 TD"
+        ],
+        [
+          "REC",
+          "A. Barner (SEA)",
+          "1 REC, 34 YDS"
+        ],
+        [
+          "PASS",
+          "D. Prescott (DAL)",
+          "16/24, 193 YDS, 1 TD, 2 INT"
+        ],
+        [
+          "RUSH",
+          "J. Williams (DAL)",
+          "14 CAR, 32 YDS"
+        ],
+        [
+          "REC",
+          "C. Lamb (DAL)",
+          "5 REC, 99 YDS, 1 TD"
+        ]
+      ],
+      "as": 10,
+      "hs": 36
     }
   ],
   "recap": {
