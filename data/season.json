@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Wed, 12/9, 6:44 PM ET",
+  "updated": "Thu, 12/10, 9:08 PM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -765,12 +765,15 @@
   },
   "games": [
     {
-      "when": "Thu 12/10 · 8:15 PM ET",
+      "when": "Thu 12/10 · 3:35 - 2nd",
       "away": "MIN",
       "home": "NE",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 0,
+      "hs": 0,
+      "clock": "3:35 - 2nd"
     },
     {
       "when": "Sun 12/13 · 1:00 PM ET",
