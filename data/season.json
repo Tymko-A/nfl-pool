@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Thu, 12/10, 9:08 PM ET",
+  "updated": "Fri, 12/11, 8:58 PM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -72,10 +72,10 @@
       "name": "New England Patriots",
       "conf": "NFC",
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pf": 282,
-      "pa": 276,
+      "pf": 291,
+      "pa": 286,
       "color": "#002a5c"
     },
     "TB": {
@@ -280,7 +280,7 @@
       "",
       "W",
       "W",
-      ""
+      "L"
     ],
     "LAR": [
       "L",
@@ -616,7 +616,7 @@
       "L",
       "W",
       "W",
-      ""
+      "W"
     ],
     "GB": [
       "L",
@@ -765,15 +765,45 @@
   },
   "games": [
     {
-      "when": "Thu 12/10 · 3:35 - 2nd",
+      "when": "Thu 12/10 · Final",
       "away": "MIN",
       "home": "NE",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 0,
-      "hs": 0,
-      "clock": "3:35 - 2nd"
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "T. DeVito (NE)",
+          "16/33, 163 YDS, 2 INT"
+        ],
+        [
+          "RUSH",
+          "R. Stevenson (NE)",
+          "13 CAR, 34 YDS"
+        ],
+        [
+          "REC",
+          "R. Doubs (NE)",
+          "4 REC, 54 YDS"
+        ],
+        [
+          "PASS",
+          "K. Cousins (MIN)",
+          "24/38, 266 YDS, 2 INT"
+        ],
+        [
+          "RUSH",
+          "J. Mason (MIN)",
+          "12 CAR, 38 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "J. Jefferson (MIN)",
+          "7 REC, 83 YDS"
+        ]
+      ],
+      "as": 10,
+      "hs": 9
     },
     {
       "when": "Sun 12/13 · 1:00 PM ET",
