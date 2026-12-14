@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Sun, 12/13, 7:17 PM ET",
+  "updated": "Mon, 12/14, 1:52 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -101,11 +101,11 @@
     "SF": {
       "name": "San Francisco 49ers",
       "conf": "AFC",
-      "w": 11,
+      "w": 12,
       "l": 1,
       "t": 0,
-      "pf": 369,
-      "pa": 246,
+      "pf": 396,
+      "pa": 258,
       "color": "#aa0000"
     },
     "PIT": {
@@ -131,21 +131,21 @@
     "BUF": {
       "name": "Buffalo Bills",
       "conf": "NFC",
-      "w": 10,
+      "w": 11,
       "l": 2,
       "t": 0,
-      "pf": 350,
-      "pa": 244,
+      "pf": 390,
+      "pa": 281,
       "color": "#00338d"
     },
     "GB": {
       "name": "Green Bay Packers",
       "conf": "AFC",
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pf": 272,
-      "pa": 267,
+      "pf": 309,
+      "pa": 307,
       "color": "#203731"
     },
     "DEN": {
@@ -201,11 +201,11 @@
     "SEA": {
       "name": "Seattle Seahawks",
       "conf": "AFC",
-      "w": 7,
+      "w": 8,
       "l": 5,
       "t": 0,
-      "pf": 276,
-      "pa": 205,
+      "pf": 314,
+      "pa": 215,
       "color": "#69be28"
     },
     "LAC": {
@@ -242,10 +242,10 @@
       "name": "Los Angeles Rams",
       "conf": "AFC",
       "w": 7,
-      "l": 5,
+      "l": 6,
       "t": 0,
-      "pf": 284,
-      "pa": 217,
+      "pf": 296,
+      "pa": 244,
       "color": "#003594"
     }
   },
@@ -264,7 +264,7 @@
       "",
       "L",
       "W",
-      ""
+      "W"
     ],
     "NE": [
       "L",
@@ -296,7 +296,7 @@
       "",
       "W",
       "L",
-      ""
+      "L"
     ],
     "SF": [
       "W",
@@ -312,7 +312,7 @@
       "W",
       "W",
       "W",
-      ""
+      "W"
     ],
     "CIN": [
       "W",
@@ -568,7 +568,7 @@
       "W",
       "W",
       "L",
-      ""
+      "W"
     ],
     "LV": [
       "W",
@@ -632,7 +632,7 @@
       "",
       "L",
       "W",
-      ""
+      "L"
     ],
     "PHI": [
       "W",
@@ -712,7 +712,7 @@
       "W",
       "W",
       "L",
-      ""
+      "L"
     ],
     "DAL": [
       "L",
@@ -764,6 +764,47 @@
     ]
   },
   "games": [
+    {
+      "when": "Thu 12/10 · Final",
+      "away": "MIN",
+      "home": "NE",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "T. DeVito (NE)",
+          "16/33, 163 YDS, 2 INT"
+        ],
+        [
+          "RUSH",
+          "R. Stevenson (NE)",
+          "13 CAR, 34 YDS"
+        ],
+        [
+          "REC",
+          "R. Doubs (NE)",
+          "4 REC, 54 YDS"
+        ],
+        [
+          "PASS",
+          "K. Cousins (MIN)",
+          "24/38, 266 YDS, 2 INT"
+        ],
+        [
+          "RUSH",
+          "J. Mason (MIN)",
+          "12 CAR, 38 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "J. Jefferson (MIN)",
+          "7 REC, 83 YDS"
+        ]
+      ],
+      "as": 10,
+      "hs": 9
+    },
     {
       "when": "Sun 12/13 · Final",
       "away": "KC",
@@ -1093,75 +1134,127 @@
       "hs": 18
     },
     {
-      "when": "Thu 12/10 · Final",
-      "away": "MIN",
-      "home": "NE",
+      "when": "Sun 12/13 · Final",
+      "away": "LAR",
+      "home": "SF",
       "done": true,
       "live": false,
       "leaders": [
         [
           "PASS",
-          "T. DeVito (NE)",
-          "16/33, 163 YDS, 2 INT"
+          "B. Purdy (SF)",
+          "20/28, 217 YDS, 2 TD"
         ],
         [
           "RUSH",
-          "R. Stevenson (NE)",
-          "13 CAR, 34 YDS"
+          "C. McCaffrey (SF)",
+          "16 CAR, 69 YDS"
         ],
         [
           "REC",
-          "R. Doubs (NE)",
-          "4 REC, 54 YDS"
+          "D. Samuel Sr. (SF)",
+          "6 REC, 80 YDS"
         ],
         [
           "PASS",
-          "K. Cousins (MIN)",
-          "24/38, 266 YDS, 2 INT"
+          "M. Stafford (LAR)",
+          "20/34, 236 YDS, 2 INT"
         ],
         [
           "RUSH",
-          "J. Mason (MIN)",
-          "12 CAR, 38 YDS, 1 TD"
+          "B. Corum (LAR)",
+          "11 CAR, 93 YDS"
         ],
         [
           "REC",
-          "J. Jefferson (MIN)",
-          "7 REC, 83 YDS"
+          "T. Atwell (LAR)",
+          "3 REC, 48 YDS"
+        ]
+      ],
+      "as": 12,
+      "hs": 27
+    },
+    {
+      "when": "Sun 12/13 · Final",
+      "away": "NYG",
+      "home": "SEA",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "S. Darnold (SEA)",
+          "14/18, 234 YDS, 5 TD"
+        ],
+        [
+          "RUSH",
+          "E. Wilson (SEA)",
+          "10 CAR, 72 YDS"
+        ],
+        [
+          "REC",
+          "J. Smith-Njigba (SEA)",
+          "7 REC, 171 YDS, 3 TD"
+        ],
+        [
+          "PASS",
+          "J.J. McCarthy (NYG)",
+          "17/30, 166 YDS, 1 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "C. Skattebo (NYG)",
+          "11 CAR, 45 YDS"
+        ],
+        [
+          "REC",
+          "I. Likely (NYG)",
+          "7 REC, 66 YDS, 1 TD"
         ]
       ],
       "as": 10,
-      "hs": 9
+      "hs": 38
     },
     {
-      "when": "Sun 12/13 · 0:45 - 4th",
-      "away": "LAR",
-      "home": "SF",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 12,
-      "hs": 27,
-      "clock": "0:45 - 4th"
-    },
-    {
-      "when": "Sun 12/13 · 6:47 - 4th",
-      "away": "NYG",
-      "home": "SEA",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 10,
-      "hs": 38,
-      "clock": "6:47 - 4th"
-    },
-    {
-      "when": "Sun 12/13 · 8:20 PM ET",
+      "when": "Sun 12/13 · Final",
       "away": "BUF",
       "home": "GB",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "J. Love (GB)",
+          "25/35, 282 YDS, 3 TD"
+        ],
+        [
+          "RUSH",
+          "J. Jacobs (GB)",
+          "19 CAR, 76 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "M. Golden (GB)",
+          "4 REC, 94 YDS, 2 TD"
+        ],
+        [
+          "PASS",
+          "J. Allen (BUF)",
+          "28/34, 256 YDS, 4 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "J. Cook III (BUF)",
+          "14 CAR, 96 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "D. Moore (BUF)",
+          "7 REC, 98 YDS, 1 TD"
+        ]
+      ],
+      "as": 40,
+      "hs": 37
     },
     {
       "when": "Mon 12/14 · 8:15 PM ET",
