@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updated": "Mon, 12/14, 7:52 AM ET",
+  "updated": "Tue, 12/15, 12:49 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -112,10 +112,10 @@
       "name": "Pittsburgh Steelers",
       "conf": "AFC",
       "w": 8,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pf": 254,
-      "pa": 216,
+      "pf": 263,
+      "pa": 243,
       "color": "#ffb612"
     },
     "DAL": {
@@ -171,11 +171,11 @@
     "JAX": {
       "name": "Jacksonville Jaguars",
       "conf": "AFC",
-      "w": 8,
+      "w": 9,
       "l": 4,
       "t": 0,
-      "pf": 333,
-      "pa": 214,
+      "pf": 360,
+      "pa": 223,
       "color": "#006778"
     },
     "PHI": {
@@ -456,7 +456,7 @@
       "L",
       "W",
       "W",
-      ""
+      "L"
     ],
     "ATL": [
       "L",
@@ -520,7 +520,7 @@
       "L",
       "W",
       "L",
-      ""
+      "W"
     ],
     "CLE": [
       "L",
@@ -1257,12 +1257,45 @@
       "hs": 37
     },
     {
-      "when": "Mon 12/14 · 8:15 PM ET",
+      "when": "Mon 12/14 · Final",
       "away": "PIT",
       "home": "JAX",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "T. Lawrence (JAX)",
+          "17/28, 175 YDS, 1 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "B. Tuten (JAX)",
+          "20 CAR, 79 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "J. Meyers (JAX)",
+          "9 REC, 88 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "M. Rudolph (PIT)",
+          "19/30, 231 YDS, 1 INT"
+        ],
+        [
+          "RUSH",
+          "J. Warren (PIT)",
+          "13 CAR, 42 YDS"
+        ],
+        [
+          "REC",
+          "D. Metcalf (PIT)",
+          "3 REC, 91 YDS"
+        ]
+      ],
+      "as": 9,
+      "hs": 27
     }
   ],
   "recap": {
