@@ -1,0 +1,184 @@
+{
+  "week": "Week 14",
+  "headline": "Jordy stretches his lead while Chris plays himself",
+  "dek": "Jordy swept his way to a two-point cushion, Taras went 2-0 and still sits last, and Tymko's 0-2 handed third place to Ben. Chris beat Chris 40-37, which still counted as a point.",
+  "takeaways": [
+    "Jordy went 2-0 with the Lions and Broncos and now leads Chris by two, up from one before the week. Both of his wins were by a touchdown or less.",
+    "Four head-to-heads were decided, and one of them was Chris against Chris. Bills 40, Packers 37. He banked his point either way.",
+    "Taras went 2-0 and his teams scored 93 points between them, but he is still last with 9. The Chargers are 2-11 and the Panthers are 7-6.",
+    "Ben's 49ers beat Tymko's Rams in a head-to-head and Ben moved past Tymko into third. Tymko went 0-2."
+  ],
+  "games": [
+    {
+      "winKey": "MIN",
+      "winScore": 10,
+      "loseKey": "NE",
+      "loseScore": 9,
+      "text": "Adrian's Patriots lost a game nobody should be proud to have been in, 10-9 to the Vikings. T. DeVito went 16/33 for 163 yards and two interceptions, R. Stevenson needed 13 carries to find 34 yards, and R. Doubs led the way with 4 catches for 54. Cousins threw two picks of his own (24/38, 266 yards), but J. Jefferson caught seven for 83 and J. Mason ran in a touchdown on 12 carries for 38 yards. That was enough.\n\nNobody in the pool owns Minnesota, so this was pure damage for Adrian: the Patriots slip to 7-6 and his week was saved only by the Bucs. He gets a chance to fix it Monday night, when the Patriots visit Tymko's Chiefs in a head-to-head."
+    },
+    {
+      "winKey": "CIN",
+      "winScore": 30,
+      "loseKey": "KC",
+      "loseScore": 20,
+      "text": "Tymko's Chiefs went to Cincinnati and lost 30-20. Burrow was efficient at 20/31 for 217 yards, C. Brown ran 17 times for 80 yards and a score, and J. Chase added 7 catches for 80. Mahomes (19/34, 243 yards, 2 TD) also threw 2 interceptions, and T. Kelce's 7 catches for 100 yards and a touchdown could not cover for that. K. Walker III managed 59 yards on 19 carries.\n\nThe Chiefs fall to 9-4 and were half of Tymko's 0-2 week. Tymko is now four points behind Jordy. He gets a head-to-head Monday night when Adrian's Patriots come to Kansas City, so at least one of his teams is guaranteed to be playing a team that can't help but be a point for somebody else."
+    },
+    {
+      "winKey": "DET",
+      "winScore": 31,
+      "loseKey": "TEN",
+      "loseScore": 24,
+      "text": "Jordy's Lions held off the Titans 31-24 at home. Goff went 24/33 for 286 yards and 2 TD, and J. Williams was the star with 6 catches for 132 yards and a touchdown. I. Pacheco added 57 yards on 15 carries. Tennessee did not go quietly. C. Ward threw for 256 yards and 2 TD on 29/40, C. Tate caught 6 for 112 and a score, and T. Pollard ran for a touchdown.\n\nThe Lions are 10-3, and a seven-point margin is the sort of thing that makes Jordy's lead look more comfortable than it is. It is still a win, and he stays on top. Next up is a Sunday night trip to Minnesota, the team that just beat Adrian's Patriots by a point."
+    },
+    {
+      "winKey": "DEN",
+      "winScore": 24,
+      "loseKey": "NYJ",
+      "loseScore": 22,
+      "text": "Jordy's Broncos escaped the Jets 24-22, and it was closer than a team with 10 wins should allow. B. Nix threw for 314 yards on 24/37 with a touchdown and an interception, P. Bryant caught a score on 4 catches for 79 yards, and J. Coleman ran one in on 14 carries for 39 yards. G. Smith threw for just 171 yards on 20/39 for the Jets, and B. Allen ran 16 times for 62 yards. It was still two points of margin.\n\nIt was a ugly win, but a win is a win, and with the Lions it makes a 2-0 week for Jordy. Denver is 10-3. Next Sunday afternoon they visit Las Vegas, and Jordy will happily take any version of that game."
+    },
+    {
+      "winKey": "IND",
+      "winScore": 27,
+      "loseKey": "PHI",
+      "loseScore": 0,
+      "text": "Matej's Eagles were shut out 27-0 at home by the Colts. J. Milton III went 10/18 for 69 yards with an interception, S. Barkley got 10 carries for 43 yards, and M. Lemon led the team with 47 receiving yards. At the other end, Richardson Sr. threw for 210 yards and 3 TD on 19/31, and J. Taylor handled the ball 31 times for 107 yards. L. Treadwell caught 5 for 56.\n\nThe Eagles are 4-9, and Matej's net-point total took a real hit from the zero on the board. The Jaguars saved his week. He now hosts Orest's Seahawks on Saturday in a head-to-head, which is not what a team looking for a bounce back wants."
+    },
+    {
+      "winKey": "WSH",
+      "winScore": 22,
+      "loseKey": "HOU",
+      "loseScore": 19,
+      "text": "Ben's Texans lost 22-19 in Washington, and it is hard to see how. C.J. Stroud threw it 50 times (32/50, 254 yards, 1 TD, 1 INT), N. Collins caught 7 for 83, and W. Marks managed 40 yards on 13 carries. Jayden Daniels, by contrast, went 12/17 for 79 yards and a touchdown, but J. Croskey-Merritt ran 17 times for 130 yards and that is what did the damage. S. Diggs caught 4 for 48.\n\nHouston is 5-8 and Ben's AFC team is an anchor on his pool season. His 49ers did the heavy lifting. The Texans host Matej's Jaguars on Sunday in a head-to-head, and Ben is currently the favorite to find another way to lose by a field goal."
+    },
+    {
+      "winKey": "CAR",
+      "winScore": 52,
+      "loseKey": "NO",
+      "loseScore": 35,
+      "text": "Taras's Panthers won a 52-35 shootout with the Saints. B. Young was close to perfect at 23/30 for 312 yards and 4 TD, and C. Hubbard carried 31 times for 174 yards and 3 TD. J. Coker added 8 catches for 90. The Saints kept pace for a while, with S. Rattler throwing for 327 yards and 2 TD (24/35) but also 2 interceptions, and C. Olave putting up 7 catches for 146 and a score.\n\nThe Panthers are 7-6 and Taras's NFC team is quietly his best asset. He is still in last place, but he picked up two points on the week. The Panthers host CIN on Sunday at 1:00 PM ET, which will not involve a head-to-head."
+    },
+    {
+      "winKey": "TB",
+      "winScore": 33,
+      "loseKey": "BAL",
+      "loseScore": 32,
+      "text": "This was the best game of the week, and a head-to-head: Adrian's Bucs beat Orest's Ravens 33-32. B. Mayfield was great at 35/47 for 306 yards and 4 TD, T. Hurst III caught 6 for 75 and 2 TD, and B. Irving ran 17 times for 48. Baltimore matched them with Brissett going 19/28 for 303 yards and 3 TD (and one interception). Z. Flowers caught 4 for 104 and a touchdown and J. Hill ran 4 times for 84 yards, and none of it was quite enough.\n\nAdrian gets the point and Orest gets nothing from the game, and the Ravens drop to 4-9. Adrian's Bucs host the Saints Sunday at 1:00 PM ET. Orest's Ravens go to Pittsburgh at the same time for another head-to-head against Bill's Steelers."
+    },
+    {
+      "winKey": "LAC",
+      "winScore": 41,
+      "loseKey": "LV",
+      "loseScore": 18,
+      "text": "Taras's Chargers won in Las Vegas, 41-18. Herbert went 18/26 for 272 yards and 3 TD with one interception, and added 57 yards and a touchdown on the ground. Q. Johnston caught 5 for 136 and a score. For the Raiders, F. Mendoza threw for 211 yards on 17/33, T. Tucker caught a touchdown on 5 catches for 87, and M. Washington Jr. ran 8 times for 58 yards.\n\nThe Chargers are 2-11, so Taras took one of the few wins his AFC team will see this year. It helped make a 2-0 week. Thursday night's reward is a head-to-head at home against Ben's 49ers, 12-1, which is the sort of reward a man gets for pushing his luck."
+    },
+    {
+      "winKey": "SF",
+      "winScore": 27,
+      "loseKey": "LAR",
+      "loseScore": 12,
+      "text": "Ben's 49ers beat Tymko's Rams 27-12 in a head-to-head. Purdy was efficient (20/28, 217 yards, 2 TD), C. McCaffrey got 69 yards on 16 carries, and D. Samuel Sr. caught 6 for 80. Stafford threw for 236 yards on 20/34 but was picked off twice, B. Corum ran 11 times for 93 yards, and T. Atwell caught only 3 passes for 48.\n\nBen takes the point, and the 49ers are 12-1. The Rams drop to 7-6, and Tymko's week went from bad to 0-2. The swing moved Ben to 17 points and past Tymko, who has 16, into third. The 49ers visit Taras's Chargers Thursday night in another head-to-head."
+    },
+    {
+      "winKey": "SEA",
+      "winScore": 38,
+      "loseKey": "NYG",
+      "loseScore": 10,
+      "text": "Orest's Seahawks routed the Giants 38-10. Darnold was nearly perfect at 14/18 for 234 yards and 5 TD, and J. Smith-Njigba made the most of it with 7 catches for 171 yards and 3 TD. E. Wilson added 72 yards on 10 carries. J.J. McCarthy completed 17/30 for 166 yards with a touchdown and an interception, C. Skattebo ran 11 times for 45 yards, and I. Likely caught 7 for 66 and the score.\n\nSeattle is 8-5, and Orest's only win of the week was at least a loud one. He also gained 27 net points on his week, a total that kept him ahead of Adrian in the standings. He now faces a Saturday trip to Philadelphia to take on Matej's Eagles in a head-to-head."
+    },
+    {
+      "winKey": "BUF",
+      "winScore": 40,
+      "loseKey": "GB",
+      "loseScore": 37,
+      "text": "Chris faced Chris, and the Bills won 40-37 over the Packers. J. Allen went 28/34 for 256 yards and 4 TD with one interception, J. Cook III added 96 yards and a touchdown on 14 carries, and D. Moore caught 7 for 98 and a score. Green Bay never faded. J. Love threw for 282 yards and 3 TD on 25/35, J. Jacobs ran 19 times for 76 yards and a touchdown, and M. Golden caught 4 for 94 and 2 TD.\n\nIt was a head-to-head in the loosest sense: Chris had to gain a point and could not lose one. The Bills are 11-2 and the Packers 7-6. His net for the week was exactly zero, because the 40-37 went in one column and out the other. The Bills host Chicago on Saturday night and the Packers host Miami on Sunday, so Chris is back to playing other people."
+    },
+    {
+      "winKey": "JAX",
+      "winScore": 27,
+      "loseKey": "PIT",
+      "loseScore": 9,
+      "text": "Matej's Jaguars beat Bill's Steelers 27-9 in a head-to-head. T. Lawrence went 17/28 for 175 yards with a touchdown and an interception, B. Tuten ran 20 times for 79 yards and a score, and J. Meyers caught 9 for 88 and a touchdown. M. Rudolph threw for 231 yards on 19/30 with an interception and D. Metcalf caught just 3 balls for 91. J. Warren managed 42 yards on 13 carries.\n\nMatej takes the point and Bill takes a bad night. The Steelers fall to 8-5 and Bill's net total dropped by 18 on the week. Matej pulled even with Bill on 13 points and edges past him into fifth on net points. Both of Bill's teams now play in head-to-heads next week: the Steelers host Orest's Ravens and the Cowboys visit Tymko's Rams."
+    }
+  ],
+  "entrants": [
+    {
+      "name": "Taras",
+      "result": "2-0",
+      "tone": "good",
+      "text": "Taras went 2-0 and his teams scored 93 points between them: the Panthers beat the Saints 52-35 and the Chargers won 41-18 in Las Vegas. He is still last with 9, three points behind Orest and Adrian. Next week the Chargers host Ben's 49ers Thursday night in a head-to-head, and the Panthers host CIN on Sunday at 1:00 PM ET."
+    },
+    {
+      "name": "Jordy",
+      "result": "2-0",
+      "tone": "good",
+      "text": "Jordy's Lions beat the Titans 31-24 and his Broncos nipped the Jets 24-22, so he now leads Chris by two with 20 points. Next week brings Broncos at Las Vegas on Sunday afternoon and Lions at Minnesota on Sunday night, and neither is a head-to-head."
+    },
+    {
+      "name": "Orest",
+      "result": "1-1",
+      "tone": "flat",
+      "text": "Orest's Seahawks hammered the Giants 38-10, while his Ravens lost a 33-32 thriller to Adrian's Bucs in a head-to-head. He sits seventh on 12 points. Next week he has two head-to-heads: the Seahawks at Matej's Eagles on Saturday, and the Ravens at Bill's Steelers on Sunday at 1:00 PM ET."
+    },
+    {
+      "name": "Ben",
+      "result": "1-1",
+      "tone": "good",
+      "text": "Ben's 49ers beat Tymko's Rams 27-12 in a head-to-head, but his Texans lost 22-19 in Washington. The 49ers win lifts him to third with 17. He faces two head-to-heads next: the 49ers at Taras's Chargers Thursday night, and the Texans hosting Matej's Jaguars on Sunday at 1:00 PM ET."
+    },
+    {
+      "name": "Chris",
+      "result": "1-1",
+      "tone": "flat",
+      "text": "Chris's Bills beat Chris's Packers 40-37, which means he went 1-1 against himself and stays second with 18. Next week is cleaner: the Bills host Chicago on Saturday night and the Packers host Miami on Sunday at 1:00 PM ET."
+    },
+    {
+      "name": "Adrian",
+      "result": "1-1",
+      "tone": "flat",
+      "text": "Adrian's Patriots lost 10-9 to the Vikings, but his Bucs won a 33-32 head-to-head over Orest's Ravens. That leaves him eighth with 12. Next week the Bucs host the Saints on Sunday at 1:00 PM ET, and the Patriots visit Tymko's Chiefs on Monday night in a head-to-head."
+    },
+    {
+      "name": "Matej",
+      "result": "1-1",
+      "tone": "flat",
+      "text": "Matej's Eagles were blanked 27-0 by the Colts, but his Jaguars beat Bill's Steelers 27-9 in a head-to-head, and he moves into fifth on the net-points tiebreak. Next week he faces two head-to-heads: the Eagles host Orest's Seahawks on Saturday, and the Jaguars visit Ben's Texans on Sunday at 1:00 PM ET."
+    },
+    {
+      "name": "Bill",
+      "result": "0-1",
+      "tone": "bad",
+      "text": "Bill's Steelers were beaten 27-9 by Matej's Jaguars in a head-to-head, and his Cowboys were on a bye, so he scored nothing and slipped to sixth. Next week brings two head-to-heads: the Steelers host Orest's Ravens on Sunday at 1:00 PM ET, and the Cowboys visit Tymko's Rams that afternoon at 4:25."
+    },
+    {
+      "name": "Tymko",
+      "result": "0-2",
+      "tone": "bad",
+      "text": "Tymko had the lone 0-2 week: the Chiefs lost 30-20 in Cincinnati and the Rams dropped a head-to-head to Ben's 49ers, 27-12. He slides to fourth with 16, four points behind Jordy. Next week brings two more head-to-heads: Bill's Cowboys visit the Rams on Sunday at 4:25 PM ET, and Adrian's Patriots visit the Chiefs on Monday night."
+    }
+  ],
+  "ahead": [
+    "Thursday night (8:15 PM ET): Ben's 49ers visit Taras's Chargers in a head-to-head to open Week 15. Ben gets the 12-1 team, Taras the 2-11 one.",
+    "Saturday and Sunday are full of head-to-heads: Orest's Seahawks at Matej's Eagles on Saturday at 5:00 PM ET, then Sunday at 1:00 PM ET, Orest's Ravens at Bill's Steelers and Matej's Jaguars at Ben's Texans, followed by Bill's Cowboys at Tymko's Rams at 4:25 PM ET.",
+    "Monday night (8:15 PM ET): Adrian's Patriots visit Tymko's Chiefs in a head-to-head. Jordy's Broncos and Lions both play Sunday, at 4:25 PM and 8:20 PM ET, with no head-to-heads in sight."
+  ],
+  "notes": [
+    {
+      "label": "Biggest swing",
+      "value": "Ben over Tymko",
+      "sub": "49ers' 27-12 head-to-head win flips third and fourth"
+    },
+    {
+      "label": "Best individual line",
+      "value": "J. Smith-Njigba",
+      "sub": "7 catches, 171 yards, 3 TD in Orest's 38-10 rout"
+    },
+    {
+      "label": "Worst night",
+      "value": "Matej's Eagles",
+      "sub": "shut out 27-0 at home, 69 passing yards"
+    }
+  ],
+  "generated": "Written Tue, 12/15, 11:37 PM ET from the nightly feed",
+  "weekNumber": 14
+}
