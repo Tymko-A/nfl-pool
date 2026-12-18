@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updated": "Thu, 12/17, 10:28 AM ET",
+  "updated": "Fri, 12/18, 10:28 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -101,11 +101,11 @@
     "SF": {
       "name": "San Francisco 49ers",
       "conf": "AFC",
-      "w": 12,
+      "w": 13,
       "l": 1,
       "t": 0,
-      "pf": 396,
-      "pa": 258,
+      "pf": 427,
+      "pa": 279,
       "color": "#aa0000"
     },
     "PIT": {
@@ -212,10 +212,10 @@
       "name": "Los Angeles Chargers",
       "conf": "NFC",
       "w": 2,
-      "l": 11,
+      "l": 12,
       "t": 0,
-      "pf": 231,
-      "pa": 339,
+      "pf": 252,
+      "pa": 370,
       "color": "#0080c6"
     },
     "CAR": {
@@ -316,7 +316,7 @@
       "W",
       "W",
       "W",
-      ""
+      "W"
     ],
     "CIN": [
       "W",
@@ -707,7 +707,7 @@
       "L",
       "L",
       "W",
-      ""
+      "L"
     ],
     "ARI": [
       "W",
@@ -797,12 +797,45 @@
   },
   "games": [
     {
-      "when": "Thu 12/17 · 8:15 PM ET",
+      "when": "Thu 12/17 · Final",
       "away": "SF",
       "home": "LAC",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "J. Herbert (LAC)",
+          "29/45, 291 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "O. Hampton (LAC)",
+          "12 CAR, 44 YDS"
+        ],
+        [
+          "REC",
+          "Q. Johnston (LAC)",
+          "6 REC, 62 YDS"
+        ],
+        [
+          "PASS",
+          "B. Purdy (SF)",
+          "24/33, 327 YDS, 3 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "C. McCaffrey (SF)",
+          "15 CAR, 39 YDS"
+        ],
+        [
+          "REC",
+          "C. McCaffrey (SF)",
+          "7 REC, 113 YDS, 1 TD"
+        ]
+      ],
+      "as": 31,
+      "hs": 21
     },
     {
       "when": "Sat 12/19 · 5:00 PM ET",
