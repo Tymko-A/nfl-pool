@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updated": "Sun, 12/20, 9:56 AM ET",
+  "updated": "Sun, 12/20, 3:22 PM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -920,44 +920,59 @@
       "hs": 34
     },
     {
-      "when": "Sun 12/20 · 1:00 PM ET",
+      "when": "Sun 12/20 · 13:35 - 4th",
       "away": "MIA",
       "home": "GB",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 7,
+      "hs": 21,
+      "clock": "13:35 - 4th"
     },
     {
-      "when": "Sun 12/20 · 1:00 PM ET",
+      "when": "Sun 12/20 · 0:54 - 3rd",
       "away": "BAL",
       "home": "PIT",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 7,
+      "hs": 10,
+      "clock": "0:54 - 3rd"
     },
     {
-      "when": "Sun 12/20 · 1:00 PM ET",
+      "when": "Sun 12/20 · 1:13 - 3rd",
       "away": "NO",
       "home": "TB",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 18,
+      "hs": 17,
+      "clock": "1:13 - 3rd"
     },
     {
-      "when": "Sun 12/20 · 1:00 PM ET",
+      "when": "Sun 12/20 · 4:04 - 3rd",
       "away": "CIN",
       "home": "CAR",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 13,
+      "hs": 38,
+      "clock": "4:04 - 3rd"
     },
     {
-      "when": "Sun 12/20 · 1:00 PM ET",
+      "when": "Sun 12/20 · 3:28 - 3rd",
       "away": "JAX",
       "home": "HOU",
       "done": false,
-      "live": false,
-      "leaders": []
+      "live": true,
+      "leaders": [],
+      "as": 16,
+      "hs": 3,
+      "clock": "3:28 - 3rd"
     },
     {
       "when": "Sun 12/20 · 4:25 PM ET",
