@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updated": "Sun, 12/20, 11:25 PM ET",
+  "updated": "Mon, 12/21, 7:12 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -797,6 +797,129 @@
   },
   "games": [
     {
+      "when": "Thu 12/17 · Final",
+      "away": "SF",
+      "home": "LAC",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "J. Herbert (LAC)",
+          "29/45, 291 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "O. Hampton (LAC)",
+          "12 CAR, 44 YDS"
+        ],
+        [
+          "REC",
+          "Q. Johnston (LAC)",
+          "6 REC, 62 YDS"
+        ],
+        [
+          "PASS",
+          "B. Purdy (SF)",
+          "24/33, 327 YDS, 3 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "C. McCaffrey (SF)",
+          "15 CAR, 39 YDS"
+        ],
+        [
+          "REC",
+          "C. McCaffrey (SF)",
+          "7 REC, 113 YDS, 1 TD"
+        ]
+      ],
+      "as": 31,
+      "hs": 21
+    },
+    {
+      "when": "Sat 12/19 · Final",
+      "away": "SEA",
+      "home": "PHI",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "J. Milton III (PHI)",
+          "16/24, 235 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "S. Barkley (PHI)",
+          "11 CAR, 37 YDS"
+        ],
+        [
+          "REC",
+          "D. Smith (PHI)",
+          "4 REC, 99 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "S. Darnold (SEA)",
+          "21/28, 221 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "Z. Charbonnet (SEA)",
+          "15 CAR, 60 YDS"
+        ],
+        [
+          "REC",
+          "J. Smith-Njigba (SEA)",
+          "5 REC, 65 YDS, 1 TD"
+        ]
+      ],
+      "as": 25,
+      "hs": 17
+    },
+    {
+      "when": "Sat 12/19 · Final",
+      "away": "CHI",
+      "home": "BUF",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "J. Allen (BUF)",
+          "17/28, 296 YDS, 4 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "J. Cook III (BUF)",
+          "20 CAR, 115 YDS"
+        ],
+        [
+          "REC",
+          "K. Shakir (BUF)",
+          "5 REC, 130 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "C. Williams (CHI)",
+          "26/36, 391 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "C. Williams (CHI)",
+          "5 CAR, 48 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "R. Odunze (CHI)",
+          "5 REC, 102 YDS"
+        ]
+      ],
+      "as": 28,
+      "hs": 34
+    },
+    {
       "when": "Sun 12/20 · Final",
       "away": "MIA",
       "home": "GB",
@@ -1123,129 +1246,6 @@
       ],
       "as": 27,
       "hs": 24
-    },
-    {
-      "when": "Thu 12/17 · Final",
-      "away": "SF",
-      "home": "LAC",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "J. Herbert (LAC)",
-          "29/45, 291 YDS, 2 TD"
-        ],
-        [
-          "RUSH",
-          "O. Hampton (LAC)",
-          "12 CAR, 44 YDS"
-        ],
-        [
-          "REC",
-          "Q. Johnston (LAC)",
-          "6 REC, 62 YDS"
-        ],
-        [
-          "PASS",
-          "B. Purdy (SF)",
-          "24/33, 327 YDS, 3 TD, 1 INT"
-        ],
-        [
-          "RUSH",
-          "C. McCaffrey (SF)",
-          "15 CAR, 39 YDS"
-        ],
-        [
-          "REC",
-          "C. McCaffrey (SF)",
-          "7 REC, 113 YDS, 1 TD"
-        ]
-      ],
-      "as": 31,
-      "hs": 21
-    },
-    {
-      "when": "Sat 12/19 · Final",
-      "away": "SEA",
-      "home": "PHI",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "J. Milton III (PHI)",
-          "16/24, 235 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "S. Barkley (PHI)",
-          "11 CAR, 37 YDS"
-        ],
-        [
-          "REC",
-          "D. Smith (PHI)",
-          "4 REC, 99 YDS, 1 TD"
-        ],
-        [
-          "PASS",
-          "S. Darnold (SEA)",
-          "21/28, 221 YDS, 2 TD"
-        ],
-        [
-          "RUSH",
-          "Z. Charbonnet (SEA)",
-          "15 CAR, 60 YDS"
-        ],
-        [
-          "REC",
-          "J. Smith-Njigba (SEA)",
-          "5 REC, 65 YDS, 1 TD"
-        ]
-      ],
-      "as": 25,
-      "hs": 17
-    },
-    {
-      "when": "Sat 12/19 · Final",
-      "away": "CHI",
-      "home": "BUF",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "J. Allen (BUF)",
-          "17/28, 296 YDS, 4 TD, 1 INT"
-        ],
-        [
-          "RUSH",
-          "J. Cook III (BUF)",
-          "20 CAR, 115 YDS"
-        ],
-        [
-          "REC",
-          "K. Shakir (BUF)",
-          "5 REC, 130 YDS, 1 TD"
-        ],
-        [
-          "PASS",
-          "C. Williams (CHI)",
-          "26/36, 391 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "C. Williams (CHI)",
-          "5 CAR, 48 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "R. Odunze (CHI)",
-          "5 REC, 102 YDS"
-        ]
-      ],
-      "as": 28,
-      "hs": 34
     },
     {
       "when": "Mon 12/21 · 8:15 PM ET",
