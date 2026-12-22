@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updated": "Mon, 12/21, 1:20 PM ET",
+  "updated": "Tue, 12/22, 12:57 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -71,11 +71,11 @@
     "NE": {
       "name": "New England Patriots",
       "conf": "NFC",
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "pf": 291,
-      "pa": 286,
+      "pf": 314,
+      "pa": 306,
       "color": "#002a5c"
     },
     "TB": {
@@ -232,10 +232,10 @@
       "name": "Kansas City Chiefs",
       "conf": "NFC",
       "w": 9,
-      "l": 4,
+      "l": 5,
       "t": 0,
-      "pf": 318,
-      "pa": 216,
+      "pf": 338,
+      "pa": 239,
       "color": "#e31837"
     },
     "LAR": {
@@ -282,7 +282,7 @@
       "W",
       "W",
       "L",
-      ""
+      "W"
     ],
     "LAR": [
       "L",
@@ -775,7 +775,7 @@
       "L",
       "W",
       "L",
-      ""
+      "L"
     ],
     "DEN": [
       "L",
@@ -1248,12 +1248,45 @@
       "hs": 24
     },
     {
-      "when": "Mon 12/21 · 8:15 PM ET",
+      "when": "Mon 12/21 · Final",
       "away": "NE",
       "home": "KC",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "P. Mahomes (KC)",
+          "13/27, 109 YDS"
+        ],
+        [
+          "RUSH",
+          "K. Walker III (KC)",
+          "25 CAR, 113 YDS, 2 TD"
+        ],
+        [
+          "REC",
+          "T. Kelce (KC)",
+          "5 REC, 62 YDS"
+        ],
+        [
+          "PASS",
+          "T. DeVito (NE)",
+          "23/36, 255 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "R. Stevenson (NE)",
+          "23 CAR, 81 YDS"
+        ],
+        [
+          "REC",
+          "E. Raridon (NE)",
+          "3 REC, 75 YDS, 1 TD"
+        ]
+      ],
+      "as": 23,
+      "hs": 20
     }
   ],
   "recap": {
