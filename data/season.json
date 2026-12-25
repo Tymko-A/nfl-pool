@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updated": "Thu, 12/24, 10:59 AM ET",
+  "updated": "Fri, 12/25, 11:03 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -91,11 +91,11 @@
     "HOU": {
       "name": "Houston Texans",
       "conf": "AFC",
-      "w": 5,
+      "w": 6,
       "l": 9,
       "t": 0,
-      "pf": 324,
-      "pa": 296,
+      "pf": 341,
+      "pa": 309,
       "color": "#03202f"
     },
     "SF": {
@@ -182,10 +182,10 @@
       "name": "Philadelphia Eagles",
       "conf": "AFC",
       "w": 4,
-      "l": 10,
+      "l": 11,
       "t": 0,
-      "pf": 261,
-      "pa": 366,
+      "pf": 274,
+      "pa": 383,
       "color": "#004c54"
     },
     "BAL": {
@@ -590,7 +590,7 @@
       "L",
       "L",
       "L",
-      ""
+      "W"
     ],
     "BUF": [
       "W",
@@ -698,7 +698,7 @@
       "L",
       "L",
       "L",
-      ""
+      "L"
     ],
     "WSH": [
       "L",
@@ -829,12 +829,45 @@
   },
   "games": [
     {
-      "when": "Thu 12/24 · 8:15 PM ET",
+      "when": "Thu 12/24 · Final",
       "away": "HOU",
       "home": "PHI",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "T. McKee (PHI)",
+          "14/26, 119 YDS"
+        ],
+        [
+          "RUSH",
+          "T. Bigsby (PHI)",
+          "12 CAR, 69 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "D. Smith (PHI)",
+          "3 REC, 44 YDS"
+        ],
+        [
+          "PASS",
+          "C.J. Stroud (HOU)",
+          "16/28, 114 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "W. Marks (HOU)",
+          "17 CAR, 68 YDS"
+        ],
+        [
+          "REC",
+          "M. Harrison Jr. (HOU)",
+          "6 REC, 66 YDS, 1 TD"
+        ]
+      ],
+      "as": 17,
+      "hs": 13
     },
     {
       "when": "Fri 12/25 · 1:00 PM ET",
