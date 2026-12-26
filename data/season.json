@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updated": "Fri, 12/25, 11:03 AM ET",
+  "updated": "Sat, 12/26, 10:23 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -131,31 +131,31 @@
     "BUF": {
       "name": "Buffalo Bills",
       "conf": "NFC",
-      "w": 12,
+      "w": 13,
       "l": 2,
       "t": 0,
-      "pf": 424,
-      "pa": 309,
+      "pf": 448,
+      "pa": 329,
       "color": "#00338d"
     },
     "GB": {
       "name": "Green Bay Packers",
       "conf": "AFC",
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pf": 337,
-      "pa": 314,
+      "pf": 356,
+      "pa": 335,
       "color": "#203731"
     },
     "DEN": {
       "name": "Denver Broncos",
       "conf": "NFC",
       "w": 11,
-      "l": 3,
+      "l": 4,
       "t": 0,
-      "pf": 337,
-      "pa": 299,
+      "pf": 357,
+      "pa": 323,
       "color": "#fb4f14"
     },
     "DET": {
@@ -201,11 +201,11 @@
     "SEA": {
       "name": "Seattle Seahawks",
       "conf": "AFC",
-      "w": 9,
+      "w": 10,
       "l": 5,
       "t": 0,
-      "pf": 339,
-      "pa": 232,
+      "pf": 359,
+      "pa": 245,
       "color": "#69be28"
     },
     "LAC": {
@@ -242,10 +242,10 @@
       "name": "Los Angeles Rams",
       "conf": "AFC",
       "w": 8,
-      "l": 6,
+      "l": 7,
       "t": 0,
-      "pf": 326,
-      "pa": 267,
+      "pf": 339,
+      "pa": 287,
       "color": "#003594"
     }
   },
@@ -266,7 +266,7 @@
       "W",
       "W",
       "W",
-      ""
+      "W"
     ],
     "NE": [
       "L",
@@ -302,7 +302,7 @@
       "L",
       "L",
       "W",
-      ""
+      "L"
     ],
     "SF": [
       "W",
@@ -536,7 +536,7 @@
       "W",
       "W",
       "L",
-      ""
+      "W"
     ],
     "JAX": [
       "W",
@@ -608,7 +608,7 @@
       "L",
       "W",
       "W",
-      ""
+      "W"
     ],
     "LV": [
       "W",
@@ -680,7 +680,7 @@
       "W",
       "L",
       "W",
-      ""
+      "L"
     ],
     "PHI": [
       "W",
@@ -824,7 +824,7 @@
       "W",
       "W",
       "W",
-      ""
+      "L"
     ]
   },
   "games": [
@@ -870,28 +870,127 @@
       "hs": 13
     },
     {
-      "when": "Fri 12/25 · 1:00 PM ET",
+      "when": "Fri 12/25 · Final",
       "away": "GB",
       "home": "CHI",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "C. Williams (CHI)",
+          "17/28, 120 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "D. Swift (CHI)",
+          "19 CAR, 63 YDS, 2 TD"
+        ],
+        [
+          "REC",
+          "L. Burden III (CHI)",
+          "3 REC, 22 YDS"
+        ],
+        [
+          "PASS",
+          "J. Love (GB)",
+          "21/37, 270 YDS, 2 TD, 2 INT"
+        ],
+        [
+          "RUSH",
+          "J. Jacobs (GB)",
+          "16 CAR, 29 YDS"
+        ],
+        [
+          "REC",
+          "S. Williams (GB)",
+          "6 REC, 105 YDS, 1 TD"
+        ]
+      ],
+      "as": 19,
+      "hs": 21
     },
     {
-      "when": "Fri 12/25 · 4:30 PM ET",
+      "when": "Fri 12/25 · Final",
       "away": "BUF",
       "home": "DEN",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "B. Nix (DEN)",
+          "28/46, 311 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "R. Harvey (DEN)",
+          "8 CAR, 33 YDS"
+        ],
+        [
+          "REC",
+          "P. Bryant (DEN)",
+          "10 REC, 131 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "J. Allen (BUF)",
+          "26/39, 291 YDS, 3 TD"
+        ],
+        [
+          "RUSH",
+          "J. Cook III (BUF)",
+          "16 CAR, 56 YDS"
+        ],
+        [
+          "REC",
+          "K. Shakir (BUF)",
+          "7 REC, 103 YDS, 1 TD"
+        ]
+      ],
+      "as": 24,
+      "hs": 20
     },
     {
-      "when": "Fri 12/25 · 8:15 PM ET",
+      "when": "Fri 12/25 · Final",
       "away": "LAR",
       "home": "SEA",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "S. Darnold (SEA)",
+          "19/23, 173 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "E. Wilson (SEA)",
+          "24 CAR, 113 YDS"
+        ],
+        [
+          "REC",
+          "J. Smith-Njigba (SEA)",
+          "9 REC, 121 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "M. Stafford (LAR)",
+          "24/41, 191 YDS, 2 INT"
+        ],
+        [
+          "RUSH",
+          "B. Corum (LAR)",
+          "13 CAR, 56 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "K. Mumpfield (LAR)",
+          "6 REC, 73 YDS"
+        ]
+      ],
+      "as": 13,
+      "hs": 20
     },
     {
       "when": "Sun 12/27 · 1:00 PM ET",
