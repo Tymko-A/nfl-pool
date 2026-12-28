@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updated": "Sun, 12/27, 8:25 PM ET",
+  "updated": "Mon, 12/28, 12:07 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -122,10 +122,10 @@
       "name": "Dallas Cowboys",
       "conf": "AFC",
       "w": 5,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "pf": 408,
-      "pa": 417,
+      "pf": 432,
+      "pa": 447,
       "color": "#041e42"
     },
     "BUF": {
@@ -171,11 +171,11 @@
     "JAX": {
       "name": "Jacksonville Jaguars",
       "conf": "AFC",
-      "w": 10,
+      "w": 11,
       "l": 4,
       "t": 0,
-      "pf": 376,
-      "pa": 233,
+      "pf": 406,
+      "pa": 257,
       "color": "#006778"
     },
     "PHI": {
@@ -554,7 +554,7 @@
       "L",
       "W",
       "W",
-      ""
+      "W"
     ],
     "CLE": [
       "L",
@@ -788,7 +788,7 @@
       "L",
       "",
       "L",
-      ""
+      "L"
     ],
     "KC": [
       "W",
@@ -828,6 +828,170 @@
     ]
   },
   "games": [
+    {
+      "when": "Thu 12/24 · Final",
+      "away": "HOU",
+      "home": "PHI",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "T. McKee (PHI)",
+          "14/26, 119 YDS"
+        ],
+        [
+          "RUSH",
+          "T. Bigsby (PHI)",
+          "12 CAR, 69 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "D. Smith (PHI)",
+          "3 REC, 44 YDS"
+        ],
+        [
+          "PASS",
+          "C.J. Stroud (HOU)",
+          "16/28, 114 YDS, 2 TD"
+        ],
+        [
+          "RUSH",
+          "W. Marks (HOU)",
+          "17 CAR, 68 YDS"
+        ],
+        [
+          "REC",
+          "M. Harrison Jr. (HOU)",
+          "6 REC, 66 YDS, 1 TD"
+        ]
+      ],
+      "as": 17,
+      "hs": 13
+    },
+    {
+      "when": "Fri 12/25 · Final",
+      "away": "GB",
+      "home": "CHI",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "C. Williams (CHI)",
+          "17/28, 120 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "D. Swift (CHI)",
+          "19 CAR, 63 YDS, 2 TD"
+        ],
+        [
+          "REC",
+          "L. Burden III (CHI)",
+          "3 REC, 22 YDS"
+        ],
+        [
+          "PASS",
+          "J. Love (GB)",
+          "21/37, 270 YDS, 2 TD, 2 INT"
+        ],
+        [
+          "RUSH",
+          "J. Jacobs (GB)",
+          "16 CAR, 29 YDS"
+        ],
+        [
+          "REC",
+          "S. Williams (GB)",
+          "6 REC, 105 YDS, 1 TD"
+        ]
+      ],
+      "as": 19,
+      "hs": 21
+    },
+    {
+      "when": "Fri 12/25 · Final",
+      "away": "BUF",
+      "home": "DEN",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "B. Nix (DEN)",
+          "28/46, 311 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "R. Harvey (DEN)",
+          "8 CAR, 33 YDS"
+        ],
+        [
+          "REC",
+          "P. Bryant (DEN)",
+          "10 REC, 131 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "J. Allen (BUF)",
+          "26/39, 291 YDS, 3 TD"
+        ],
+        [
+          "RUSH",
+          "J. Cook III (BUF)",
+          "16 CAR, 56 YDS"
+        ],
+        [
+          "REC",
+          "K. Shakir (BUF)",
+          "7 REC, 103 YDS, 1 TD"
+        ]
+      ],
+      "as": 24,
+      "hs": 20
+    },
+    {
+      "when": "Fri 12/25 · Final",
+      "away": "LAR",
+      "home": "SEA",
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "S. Darnold (SEA)",
+          "19/23, 173 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "E. Wilson (SEA)",
+          "24 CAR, 113 YDS"
+        ],
+        [
+          "REC",
+          "J. Smith-Njigba (SEA)",
+          "9 REC, 121 YDS, 1 TD"
+        ],
+        [
+          "PASS",
+          "M. Stafford (LAR)",
+          "24/41, 191 YDS, 2 INT"
+        ],
+        [
+          "RUSH",
+          "B. Corum (LAR)",
+          "13 CAR, 56 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "K. Mumpfield (LAR)",
+          "6 REC, 73 YDS"
+        ]
+      ],
+      "as": 13,
+      "hs": 20
+    },
     {
       "when": "Sun 12/27 · Final",
       "away": "TB",
@@ -1075,179 +1239,45 @@
       "hs": 20
     },
     {
-      "when": "Thu 12/24 · Final",
-      "away": "HOU",
-      "home": "PHI",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "T. McKee (PHI)",
-          "14/26, 119 YDS"
-        ],
-        [
-          "RUSH",
-          "T. Bigsby (PHI)",
-          "12 CAR, 69 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "D. Smith (PHI)",
-          "3 REC, 44 YDS"
-        ],
-        [
-          "PASS",
-          "C.J. Stroud (HOU)",
-          "16/28, 114 YDS, 2 TD"
-        ],
-        [
-          "RUSH",
-          "W. Marks (HOU)",
-          "17 CAR, 68 YDS"
-        ],
-        [
-          "REC",
-          "M. Harrison Jr. (HOU)",
-          "6 REC, 66 YDS, 1 TD"
-        ]
-      ],
-      "as": 17,
-      "hs": 13
-    },
-    {
-      "when": "Fri 12/25 · Final",
-      "away": "GB",
-      "home": "CHI",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "C. Williams (CHI)",
-          "17/28, 120 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "D. Swift (CHI)",
-          "19 CAR, 63 YDS, 2 TD"
-        ],
-        [
-          "REC",
-          "L. Burden III (CHI)",
-          "3 REC, 22 YDS"
-        ],
-        [
-          "PASS",
-          "J. Love (GB)",
-          "21/37, 270 YDS, 2 TD, 2 INT"
-        ],
-        [
-          "RUSH",
-          "J. Jacobs (GB)",
-          "16 CAR, 29 YDS"
-        ],
-        [
-          "REC",
-          "S. Williams (GB)",
-          "6 REC, 105 YDS, 1 TD"
-        ]
-      ],
-      "as": 19,
-      "hs": 21
-    },
-    {
-      "when": "Fri 12/25 · Final",
-      "away": "BUF",
-      "home": "DEN",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "B. Nix (DEN)",
-          "28/46, 311 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "R. Harvey (DEN)",
-          "8 CAR, 33 YDS"
-        ],
-        [
-          "REC",
-          "P. Bryant (DEN)",
-          "10 REC, 131 YDS, 1 TD"
-        ],
-        [
-          "PASS",
-          "J. Allen (BUF)",
-          "26/39, 291 YDS, 3 TD"
-        ],
-        [
-          "RUSH",
-          "J. Cook III (BUF)",
-          "16 CAR, 56 YDS"
-        ],
-        [
-          "REC",
-          "K. Shakir (BUF)",
-          "7 REC, 103 YDS, 1 TD"
-        ]
-      ],
-      "as": 24,
-      "hs": 20
-    },
-    {
-      "when": "Fri 12/25 · Final",
-      "away": "LAR",
-      "home": "SEA",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "S. Darnold (SEA)",
-          "19/23, 173 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "E. Wilson (SEA)",
-          "24 CAR, 113 YDS"
-        ],
-        [
-          "REC",
-          "J. Smith-Njigba (SEA)",
-          "9 REC, 121 YDS, 1 TD"
-        ],
-        [
-          "PASS",
-          "M. Stafford (LAR)",
-          "24/41, 191 YDS, 2 INT"
-        ],
-        [
-          "RUSH",
-          "B. Corum (LAR)",
-          "13 CAR, 56 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "K. Mumpfield (LAR)",
-          "6 REC, 73 YDS"
-        ]
-      ],
-      "as": 13,
-      "hs": 20
-    },
-    {
-      "when": "Sun 12/27 · 14:55 - 1st",
+      "when": "Sun 12/27 · Final",
       "away": "JAX",
       "home": "DAL",
-      "done": false,
-      "live": true,
-      "leaders": [],
-      "as": 0,
-      "hs": 0,
-      "clock": "14:55 - 1st"
+      "done": true,
+      "live": false,
+      "leaders": [
+        [
+          "PASS",
+          "D. Prescott (DAL)",
+          "26/41, 287 YDS, 3 TD, 2 INT"
+        ],
+        [
+          "RUSH",
+          "J. Williams (DAL)",
+          "11 CAR, 42 YDS"
+        ],
+        [
+          "REC",
+          "G. Pickens (DAL)",
+          "10 REC, 93 YDS, 2 TD"
+        ],
+        [
+          "PASS",
+          "T. Lawrence (JAX)",
+          "12/24, 141 YDS, 2 TD, 1 INT"
+        ],
+        [
+          "RUSH",
+          "J.K. Dobbins (JAX)",
+          "13 CAR, 79 YDS"
+        ],
+        [
+          "REC",
+          "J. Meyers (JAX)",
+          "4 REC, 41 YDS, 1 TD"
+        ]
+      ],
+      "as": 30,
+      "hs": 24
     },
     {
       "when": "Mon 12/28 · 8:15 PM ET",
