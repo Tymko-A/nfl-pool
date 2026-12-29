@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updated": "Mon, 12/28, 2:32 PM ET",
+  "updated": "Tue, 12/29, 1:24 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -161,11 +161,11 @@
     "DET": {
       "name": "Detroit Lions",
       "conf": "AFC",
-      "w": 11,
+      "w": 12,
       "l": 3,
       "t": 0,
-      "pf": 401,
-      "pa": 319,
+      "pf": 418,
+      "pa": 329,
       "color": "#0076b6"
     },
     "JAX": {
@@ -374,7 +374,7 @@
       "W",
       "W",
       "W",
-      ""
+      "W"
     ],
     "NO": [
       "L",
@@ -770,7 +770,7 @@
       "L",
       "L",
       "W",
-      ""
+      "L"
     ],
     "DAL": [
       "L",
@@ -1280,12 +1280,45 @@
       "hs": 24
     },
     {
-      "when": "Mon 12/28 · 8:15 PM ET",
+      "when": "Mon 12/28 · Final",
       "away": "NYG",
       "home": "DET",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "J. Goff (DET)",
+          "24/32, 275 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "J. Gibbs (DET)",
+          "25 CAR, 94 YDS, 1 TD"
+        ],
+        [
+          "REC",
+          "A. St. Brown (DET)",
+          "5 REC, 104 YDS"
+        ],
+        [
+          "PASS",
+          "J.J. McCarthy (NYG)",
+          "16/29, 182 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "T. Tracy Jr. (NYG)",
+          "10 CAR, 34 YDS"
+        ],
+        [
+          "REC",
+          "I. Likely (NYG)",
+          "7 REC, 96 YDS, 1 TD"
+        ]
+      ],
+      "as": 10,
+      "hs": 17
     }
   ],
   "recap": {
