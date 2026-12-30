@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 16,
-  "updated": "Tue, 12/29, 12:38 PM ET",
+  "week": 17,
+  "updated": "Wed, 12/30, 12:42 PM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -266,7 +266,8 @@
       "W",
       "W",
       "W",
-      "W"
+      "W",
+      ""
     ],
     "NE": [
       "L",
@@ -284,7 +285,8 @@
       "W",
       "L",
       "W",
-      "L"
+      "L",
+      ""
     ],
     "LAR": [
       "L",
@@ -302,7 +304,8 @@
       "L",
       "L",
       "W",
-      "L"
+      "L",
+      ""
     ],
     "SF": [
       "W",
@@ -320,7 +323,8 @@
       "W",
       "W",
       "W",
-      "L"
+      "L",
+      ""
     ],
     "CIN": [
       "W",
@@ -338,7 +342,8 @@
       "L",
       "W",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "TB": [
       "L",
@@ -356,7 +361,8 @@
       "W",
       "W",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "DET": [
       "W",
@@ -374,7 +380,8 @@
       "W",
       "W",
       "W",
-      "W"
+      "W",
+      ""
     ],
     "NO": [
       "L",
@@ -392,7 +399,8 @@
       "L",
       "L",
       "W",
-      "W"
+      "W",
+      ""
     ],
     "TEN": [
       "L",
@@ -410,7 +418,8 @@
       "W",
       "L",
       "W",
-      "L"
+      "L",
+      ""
     ],
     "NYJ": [
       "W",
@@ -428,7 +437,8 @@
       "",
       "L",
       "W",
-      "W"
+      "W",
+      ""
     ],
     "IND": [
       "L",
@@ -446,7 +456,8 @@
       "",
       "W",
       "L",
-      "L"
+      "L",
+      ""
     ],
     "BAL": [
       "W",
@@ -464,7 +475,8 @@
       "",
       "L",
       "T",
-      "W"
+      "W",
+      ""
     ],
     "PIT": [
       "W",
@@ -482,7 +494,8 @@
       "W",
       "L",
       "T",
-      "L"
+      "L",
+      ""
     ],
     "ATL": [
       "L",
@@ -500,7 +513,8 @@
       "L",
       "L",
       "W",
-      "L"
+      "L",
+      ""
     ],
     "CAR": [
       "L",
@@ -518,7 +532,8 @@
       "L",
       "W",
       "W",
-      "W"
+      "W",
+      ""
     ],
     "CHI": [
       "W",
@@ -536,7 +551,8 @@
       "W",
       "W",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "JAX": [
       "W",
@@ -554,7 +570,8 @@
       "L",
       "W",
       "W",
-      "W"
+      "W",
+      ""
     ],
     "CLE": [
       "L",
@@ -572,7 +589,8 @@
       "W",
       "W",
       "L",
-      "L"
+      "L",
+      ""
     ],
     "HOU": [
       "L",
@@ -590,7 +608,8 @@
       "L",
       "L",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "BUF": [
       "W",
@@ -608,7 +627,8 @@
       "L",
       "W",
       "W",
-      "W"
+      "W",
+      ""
     ],
     "LV": [
       "W",
@@ -626,7 +646,8 @@
       "",
       "L",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "MIA": [
       "L",
@@ -644,7 +665,8 @@
       "L",
       "L",
       "L",
-      "L"
+      "L",
+      ""
     ],
     "MIN": [
       "W",
@@ -662,7 +684,8 @@
       "W",
       "W",
       "L",
-      "L"
+      "L",
+      ""
     ],
     "GB": [
       "L",
@@ -680,7 +703,8 @@
       "W",
       "L",
       "W",
-      "L"
+      "L",
+      ""
     ],
     "PHI": [
       "W",
@@ -698,7 +722,8 @@
       "L",
       "L",
       "L",
-      "L"
+      "L",
+      ""
     ],
     "WSH": [
       "L",
@@ -716,7 +741,8 @@
       "L",
       "W",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "LAC": [
       "L",
@@ -734,7 +760,8 @@
       "L",
       "W",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "ARI": [
       "W",
@@ -752,7 +779,8 @@
       "W",
       "",
       "L",
-      "L"
+      "L",
+      ""
     ],
     "NYG": [
       "W",
@@ -770,7 +798,8 @@
       "L",
       "L",
       "W",
-      "L"
+      "L",
+      ""
     ],
     "DAL": [
       "L",
@@ -788,7 +817,8 @@
       "L",
       "",
       "L",
-      "L"
+      "L",
+      ""
     ],
     "KC": [
       "W",
@@ -806,7 +836,8 @@
       "W",
       "L",
       "L",
-      "W"
+      "W",
+      ""
     ],
     "DEN": [
       "L",
@@ -824,501 +855,106 @@
       "W",
       "W",
       "W",
-      "L"
+      "L",
+      ""
     ]
   },
   "games": [
     {
-      "when": "Thu 12/24 · Final",
-      "away": "HOU",
-      "home": "PHI",
-      "done": true,
+      "when": "Thu 12/31 · 8:15 PM ET",
+      "away": "BAL",
+      "home": "CIN",
+      "done": false,
       "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "T. McKee (PHI)",
-          "14/26, 119 YDS"
-        ],
-        [
-          "RUSH",
-          "T. Bigsby (PHI)",
-          "12 CAR, 69 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "D. Smith (PHI)",
-          "3 REC, 44 YDS"
-        ],
-        [
-          "PASS",
-          "C.J. Stroud (HOU)",
-          "16/28, 114 YDS, 2 TD"
-        ],
-        [
-          "RUSH",
-          "W. Marks (HOU)",
-          "17 CAR, 68 YDS"
-        ],
-        [
-          "REC",
-          "M. Harrison Jr. (HOU)",
-          "6 REC, 66 YDS, 1 TD"
-        ]
-      ],
-      "as": 17,
-      "hs": 13
+      "leaders": []
     },
     {
-      "when": "Fri 12/25 · Final",
-      "away": "GB",
-      "home": "CHI",
-      "done": true,
+      "when": "Sat 1/2 · 4:30 PM ET",
+      "away": "WSH",
+      "home": "JAX",
+      "done": false,
       "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "C. Williams (CHI)",
-          "17/28, 120 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "D. Swift (CHI)",
-          "19 CAR, 63 YDS, 2 TD"
-        ],
-        [
-          "REC",
-          "L. Burden III (CHI)",
-          "3 REC, 22 YDS"
-        ],
-        [
-          "PASS",
-          "J. Love (GB)",
-          "21/37, 270 YDS, 2 TD, 2 INT"
-        ],
-        [
-          "RUSH",
-          "J. Jacobs (GB)",
-          "16 CAR, 29 YDS"
-        ],
-        [
-          "REC",
-          "S. Williams (GB)",
-          "6 REC, 105 YDS, 1 TD"
-        ]
-      ],
-      "as": 19,
-      "hs": 21
+      "leaders": []
     },
     {
-      "when": "Fri 12/25 · Final",
-      "away": "BUF",
-      "home": "DEN",
-      "done": true,
+      "when": "Sat 1/2 · 8:00 PM ET",
+      "away": "KC",
+      "home": "LAC",
+      "done": false,
       "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "B. Nix (DEN)",
-          "28/46, 311 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "R. Harvey (DEN)",
-          "8 CAR, 33 YDS"
-        ],
-        [
-          "REC",
-          "P. Bryant (DEN)",
-          "10 REC, 131 YDS, 1 TD"
-        ],
-        [
-          "PASS",
-          "J. Allen (BUF)",
-          "26/39, 291 YDS, 3 TD"
-        ],
-        [
-          "RUSH",
-          "J. Cook III (BUF)",
-          "16 CAR, 56 YDS"
-        ],
-        [
-          "REC",
-          "K. Shakir (BUF)",
-          "7 REC, 103 YDS, 1 TD"
-        ]
-      ],
-      "as": 24,
-      "hs": 20
+      "leaders": []
     },
     {
-      "when": "Fri 12/25 · Final",
-      "away": "LAR",
-      "home": "SEA",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "S. Darnold (SEA)",
-          "19/23, 173 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "E. Wilson (SEA)",
-          "24 CAR, 113 YDS"
-        ],
-        [
-          "REC",
-          "J. Smith-Njigba (SEA)",
-          "9 REC, 121 YDS, 1 TD"
-        ],
-        [
-          "PASS",
-          "M. Stafford (LAR)",
-          "24/41, 191 YDS, 2 INT"
-        ],
-        [
-          "RUSH",
-          "B. Corum (LAR)",
-          "13 CAR, 56 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "K. Mumpfield (LAR)",
-          "6 REC, 73 YDS"
-        ]
-      ],
-      "as": 13,
-      "hs": 20
-    },
-    {
-      "when": "Sun 12/27 · Final",
-      "away": "TB",
-      "home": "ATL",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "D. Jones (ATL)",
-          "20/31, 196 YDS, 1 INT"
-        ],
-        [
-          "RUSH",
-          "B. Robinson Jr. (ATL)",
-          "8 CAR, 29 YDS"
-        ],
-        [
-          "REC",
-          "J. Dotson (ATL)",
-          "5 REC, 77 YDS"
-        ],
-        [
-          "PASS",
-          "B. Mayfield (TB)",
-          "23/30, 212 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "S. Tucker (TB)",
-          "30 CAR, 125 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "E. Egbuka (TB)",
-          "8 REC, 89 YDS, 1 TD"
-        ]
-      ],
-      "as": 26,
-      "hs": 9
-    },
-    {
-      "when": "Sun 12/27 · Final",
-      "away": "LAC",
-      "home": "MIA",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "M. Willis (MIA)",
-          "17/30, 233 YDS, 2 INT"
-        ],
-        [
-          "RUSH",
-          "O. Gordon II (MIA)",
-          "16 CAR, 62 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "C. Douglas (MIA)",
-          "8 REC, 180 YDS"
-        ],
-        [
-          "PASS",
-          "J. Herbert (LAC)",
-          "21/31, 213 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "O. Hampton (LAC)",
-          "23 CAR, 73 YDS"
-        ],
-        [
-          "REC",
-          "L. McConkey (LAC)",
-          "5 REC, 52 YDS"
-        ]
-      ],
-      "as": 22,
-      "hs": 20
-    },
-    {
-      "when": "Sun 12/27 · Final",
-      "away": "NE",
-      "home": "NYJ",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "C. Klubnik (NYJ)",
-          "18/27, 260 YDS, 2 TD"
-        ],
-        [
-          "RUSH",
-          "B. Allen (NYJ)",
-          "20 CAR, 105 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "G. Wilson (NYJ)",
-          "7 REC, 126 YDS, 1 TD"
-        ],
-        [
-          "PASS",
-          "T. DeVito (NE)",
-          "9/13, 49 YDS"
-        ],
-        [
-          "RUSH",
-          "R. Stevenson (NE)",
-          "6 CAR, 25 YDS"
-        ],
-        [
-          "REC",
-          "R. Stevenson (NE)",
-          "4 REC, 19 YDS"
-        ]
-      ],
-      "as": 0,
-      "hs": 34
-    },
-    {
-      "when": "Sun 12/27 · Final",
-      "away": "CAR",
-      "home": "PIT",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "W. Howard (PIT)",
-          "10/26, 116 YDS, 4 INT"
-        ],
-        [
-          "RUSH",
-          "J. Warren (PIT)",
-          "13 CAR, 23 YDS"
-        ],
-        [
-          "REC",
-          "G. Bernard (PIT)",
-          "3 REC, 53 YDS"
-        ],
-        [
-          "PASS",
-          "B. Young (CAR)",
-          "18/34, 172 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "C. Hubbard (CAR)",
-          "27 CAR, 124 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "T. McMillan (CAR)",
-          "10 REC, 117 YDS"
-        ]
-      ],
-      "as": 16,
-      "hs": 6
-    },
-    {
-      "when": "Sun 12/27 · Final",
-      "away": "CLE",
-      "home": "BAL",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "J. Brissett (BAL)",
-          "22/33, 217 YDS, 1 TD, 1 INT"
-        ],
-        [
-          "RUSH",
-          "J. Hill (BAL)",
-          "16 CAR, 102 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "J. Lane (BAL)",
-          "5 REC, 78 YDS"
-        ],
-        [
-          "PASS",
-          "S. Sanders (CLE)",
-          "23/37, 232 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "Q. Judkins (CLE)",
-          "9 CAR, 36 YDS"
-        ],
-        [
-          "REC",
-          "D. Boston (CLE)",
-          "5 REC, 79 YDS, 1 TD"
-        ]
-      ],
-      "as": 20,
-      "hs": 23
-    },
-    {
-      "when": "Sun 12/27 · Final",
-      "away": "SF",
-      "home": "KC",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "P. Mahomes (KC)",
-          "23/35, 196 YDS, 2 TD, 1 INT"
-        ],
-        [
-          "RUSH",
-          "K. Walker III (KC)",
-          "20 CAR, 65 YDS"
-        ],
-        [
-          "REC",
-          "T. Kelce (KC)",
-          "6 REC, 60 YDS"
-        ],
-        [
-          "PASS",
-          "B. Purdy (SF)",
-          "20/33, 206 YDS, 2 INT"
-        ],
-        [
-          "RUSH",
-          "C. McCaffrey (SF)",
-          "10 CAR, 20 YDS"
-        ],
-        [
-          "REC",
-          "K. Allen (SF)",
-          "7 REC, 79 YDS"
-        ]
-      ],
-      "as": 9,
-      "hs": 20
-    },
-    {
-      "when": "Sun 12/27 · Final",
-      "away": "JAX",
-      "home": "DAL",
-      "done": true,
-      "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "D. Prescott (DAL)",
-          "26/41, 287 YDS, 3 TD, 2 INT"
-        ],
-        [
-          "RUSH",
-          "J. Williams (DAL)",
-          "11 CAR, 42 YDS"
-        ],
-        [
-          "REC",
-          "G. Pickens (DAL)",
-          "10 REC, 93 YDS, 2 TD"
-        ],
-        [
-          "PASS",
-          "T. Lawrence (JAX)",
-          "12/24, 141 YDS, 2 TD, 1 INT"
-        ],
-        [
-          "RUSH",
-          "J.K. Dobbins (JAX)",
-          "13 CAR, 79 YDS"
-        ],
-        [
-          "REC",
-          "J. Meyers (JAX)",
-          "4 REC, 41 YDS, 1 TD"
-        ]
-      ],
-      "as": 30,
-      "hs": 24
-    },
-    {
-      "when": "Mon 12/28 · Final",
+      "when": "Sun 1/3 · 1:00 PM ET",
       "away": "NYG",
-      "home": "DET",
-      "done": true,
+      "home": "DAL",
+      "done": false,
       "live": false,
-      "leaders": [
-        [
-          "PASS",
-          "J. Goff (DET)",
-          "24/32, 275 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "J. Gibbs (DET)",
-          "25 CAR, 94 YDS, 1 TD"
-        ],
-        [
-          "REC",
-          "A. St. Brown (DET)",
-          "5 REC, 104 YDS"
-        ],
-        [
-          "PASS",
-          "J.J. McCarthy (NYG)",
-          "16/29, 182 YDS, 1 TD"
-        ],
-        [
-          "RUSH",
-          "T. Tracy Jr. (NYG)",
-          "10 CAR, 34 YDS"
-        ],
-        [
-          "REC",
-          "I. Likely (NYG)",
-          "7 REC, 96 YDS, 1 TD"
-        ]
-      ],
-      "as": 10,
-      "hs": 17
+      "leaders": []
+    },
+    {
+      "when": "Sun 1/3 · 1:00 PM ET",
+      "away": "PIT",
+      "home": "TEN",
+      "done": false,
+      "live": false,
+      "leaders": []
+    },
+    {
+      "when": "Sun 1/3 · 1:00 PM ET",
+      "away": "BUF",
+      "home": "MIA",
+      "done": false,
+      "live": false,
+      "leaders": []
+    },
+    {
+      "when": "Sun 1/3 · 1:00 PM ET",
+      "away": "LAR",
+      "home": "TB",
+      "done": false,
+      "live": false,
+      "leaders": []
+    },
+    {
+      "when": "Sun 1/3 · 1:00 PM ET",
+      "away": "SEA",
+      "home": "CAR",
+      "done": false,
+      "live": false,
+      "leaders": []
+    },
+    {
+      "when": "Sun 1/3 · 4:25 PM ET",
+      "away": "DET",
+      "home": "CHI",
+      "done": false,
+      "live": false,
+      "leaders": []
+    },
+    {
+      "when": "Sun 1/3 · 4:25 PM ET",
+      "away": "PHI",
+      "home": "SF",
+      "done": false,
+      "live": false,
+      "leaders": []
+    },
+    {
+      "when": "Sun 1/3 · 8:20 PM ET",
+      "away": "DEN",
+      "home": "NE",
+      "done": false,
+      "live": false,
+      "leaders": []
+    },
+    {
+      "when": "Mon 1/4 · 8:15 PM ET",
+      "away": "HOU",
+      "home": "GB",
+      "done": false,
+      "live": false,
+      "leaders": []
     }
   ],
   "recap": {
