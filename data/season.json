@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 17,
-  "updated": "Thu, 12/31, 11:51 AM ET",
+  "updated": "Fri, 1/1, 11:58 AM ET",
   "entries": [
     {
       "name": "Adrian",
@@ -192,10 +192,10 @@
       "name": "Baltimore Ravens",
       "conf": "AFC",
       "w": 5,
-      "l": 9,
+      "l": 10,
       "t": 1,
-      "pf": 333,
-      "pa": 386,
+      "pf": 363,
+      "pa": 423,
       "color": "#241773"
     },
     "SEA": {
@@ -343,7 +343,7 @@
       "W",
       "L",
       "W",
-      ""
+      "W"
     ],
     "TB": [
       "L",
@@ -476,7 +476,7 @@
       "L",
       "T",
       "W",
-      ""
+      "L"
     ],
     "PIT": [
       "W",
@@ -861,12 +861,45 @@
   },
   "games": [
     {
-      "when": "Thu 12/31 · 8:15 PM ET",
+      "when": "Thu 12/31 · Final",
       "away": "BAL",
       "home": "CIN",
-      "done": false,
+      "done": true,
       "live": false,
-      "leaders": []
+      "leaders": [
+        [
+          "PASS",
+          "J. Burrow (CIN)",
+          "36/59, 410 YDS, 4 TD"
+        ],
+        [
+          "RUSH",
+          "S. Perine (CIN)",
+          "8 CAR, 22 YDS"
+        ],
+        [
+          "REC",
+          "J. Chase (CIN)",
+          "12 REC, 185 YDS, 3 TD"
+        ],
+        [
+          "PASS",
+          "J. Brissett (BAL)",
+          "23/31, 328 YDS, 1 TD"
+        ],
+        [
+          "RUSH",
+          "D. Henry (BAL)",
+          "16 CAR, 109 YDS, 2 TD"
+        ],
+        [
+          "REC",
+          "Z. Flowers (BAL)",
+          "7 REC, 120 YDS"
+        ]
+      ],
+      "as": 30,
+      "hs": 37
     },
     {
       "when": "Sat 1/2 · 4:30 PM ET",
